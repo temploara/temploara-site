@@ -145,14 +145,18 @@
         justify-items: center;
       }
       .portrait {
-        width: min(380px, 90vw);
+        width: min(440px, 96vw);
         aspect-ratio: 4 / 3;
         object-fit: cover; object-position: center 18%;
-        border-radius: 999px 999px 4px 4px;
-        border: 1px solid rgba(176, 141, 79, 0.65);
-        outline: 1px solid rgba(176, 141, 79, 0.25);
-        outline-offset: 7px;
-        box-shadow: var(--shadow);
+        /* sem moldura: as bordas da foto se dissolvem no fundo escuro */
+        -webkit-mask-image:
+          linear-gradient(to right, transparent, #000 15%, #000 85%, transparent),
+          linear-gradient(to bottom, transparent, #000 9%, #000 70%, transparent 100%);
+        -webkit-mask-composite: source-in;
+        mask-image:
+          linear-gradient(to right, transparent, #000 15%, #000 85%, transparent),
+          linear-gradient(to bottom, transparent, #000 9%, #000 70%, transparent 100%);
+        mask-composite: intersect;
       }
       h1 {
         font-family: var(--display);
@@ -258,7 +262,8 @@
       .person-card > img {
         width: 100%; height: 360px;
         object-fit: cover; object-position: center 16%;
-        border-bottom: 1px solid rgba(176, 141, 79, 0.35);
+        -webkit-mask-image: linear-gradient(to bottom, #000 76%, transparent 100%);
+        mask-image: linear-gradient(to bottom, #000 76%, transparent 100%);
       }
       .person-card .pc-body { padding: 34px 32px 36px; display: flex; flex-direction: column; flex: 1; }
       .person-card .t-name {
@@ -316,8 +321,15 @@
       }
       .service img {
         width: 132px; height: 100%; min-height: 168px;
-        object-fit: cover; border-radius: 2px;
-        border: 1px solid rgba(176, 141, 79, 0.3);
+        object-fit: cover;
+        -webkit-mask-image:
+          linear-gradient(to right, transparent, #000 10%, #000 90%, transparent),
+          linear-gradient(to bottom, transparent, #000 8%, #000 88%, transparent);
+        -webkit-mask-composite: source-in;
+        mask-image:
+          linear-gradient(to right, transparent, #000 10%, #000 90%, transparent),
+          linear-gradient(to bottom, transparent, #000 8%, #000 88%, transparent);
+        mask-composite: intersect;
       }
       .service h3 {
         font-family: var(--serif);
@@ -340,8 +352,8 @@
       .service.wide .wide-img {
         width: 100%; height: 280px; min-height: 0;
         object-position: center 24%;
-        border: 0; border-bottom: 1px solid rgba(176,141,79,0.3);
-        border-radius: 0;
+        -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+        mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
       }
       .service.wide .wide-body { padding: 30px 28px 34px; text-align: center; }
       .service.wide p { max-width: 60ch; margin-left: auto; margin-right: auto; }
@@ -360,7 +372,8 @@
       .confirmacao img {
         width: 100%; height: 320px;
         object-fit: cover; object-position: center 18%;
-        border-bottom: 1px solid rgba(176, 141, 79, 0.4);
+        -webkit-mask-image: linear-gradient(to bottom, #000 74%, transparent 100%);
+        mask-image: linear-gradient(to bottom, #000 74%, transparent 100%);
       }
       .confirmacao .cf-body { padding: 36px 32px 40px; }
       .confirmacao .kicker {
@@ -513,8 +526,8 @@
       .person img {
         flex: none; width: 92px; height: 92px;
         object-fit: cover; object-position: center 22%;
-        border-radius: 999px 999px 4px 4px;
-        border: 1px solid rgba(176,141,79,0.6);
+        -webkit-mask-image: radial-gradient(ellipse 92% 92% at 50% 42%, #000 62%, transparent 100%);
+        mask-image: radial-gradient(ellipse 92% 92% at 50% 42%, #000 62%, transparent 100%);
       }
       .person .t-name { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; line-height: 1.15; margin: 0; }
       .person .t-role {
@@ -594,8 +607,8 @@
 
       /* ---------- responsive ---------- */
       @media (min-width: 760px) {
-        .hero-in { grid-template-columns: 400px 1fr; gap: 64px; text-align: left; justify-items: start; padding: 84px 0 96px; }
-        .portrait { width: 400px; }
+        .hero-in { grid-template-columns: 440px 1fr; gap: 52px; text-align: left; justify-items: start; padding: 84px 0 96px; }
+        .portrait { width: 440px; }
         .hero-rule { margin-left: 0; margin-right: 0; }
         .hero-phrase { margin-left: 0; margin-right: 0; }
         .cta-row { justify-content: flex-start; }
@@ -603,7 +616,8 @@
         .confirmacao { grid-template-columns: 360px 1fr; }
         .confirmacao img {
           height: 100%; min-height: 380px;
-          border-bottom: 0; border-right: 1px solid rgba(176,141,79,0.4);
+          -webkit-mask-image: linear-gradient(to right, #000 76%, transparent 100%);
+          mask-image: linear-gradient(to right, #000 76%, transparent 100%);
         }
         .confirmacao .cf-body {
           padding: 44px 46px;
@@ -616,7 +630,8 @@
         .service.wide { grid-column: 1 / -1; grid-template-columns: 340px 1fr; gap: 0; }
         .service.wide .wide-img {
           width: 340px; height: 100%; min-height: 320px;
-          border-bottom: 0; border-right: 1px solid rgba(176,141,79,0.3);
+          -webkit-mask-image: linear-gradient(to right, #000 78%, transparent 100%);
+          mask-image: linear-gradient(to right, #000 78%, transparent 100%);
         }
         .service.wide .wide-body {
           text-align: left; padding: 36px 40px;
