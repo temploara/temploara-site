@@ -91,38 +91,35 @@
         border-bottom: 1px solid rgba(176, 141, 79, 0.55);
       }
       .gift-in {
-        display: flex; flex-direction: column; align-items: center;
-        gap: 16px; padding-top: 26px; padding-bottom: 26px;
+        display: flex; flex-direction: row; flex-wrap: wrap;
+        align-items: center; justify-content: center;
+        gap: 8px 20px; padding-top: 12px; padding-bottom: 12px;
         text-align: center;
       }
-      .gift-text { margin: 0; line-height: 1.4; }
+      .gift-text { margin: 0; line-height: 1.45; font-size: 0.95rem; }
       .gift-text strong {
-        display: block;
         font-family: var(--serif);
-        font-size: clamp(1.6rem, 5.5vw, 2.05rem); font-weight: 600; letter-spacing: 0.02em;
+        font-size: 1.18rem; font-weight: 600; letter-spacing: 0.02em;
         color: #1d2c35;
       }
-      .gift-text span { display: block; margin-top: 4px; font-size: 0.98rem; font-weight: 300; letter-spacing: 0.04em; color: #4a5d68; }
+      .gift-text span { font-weight: 300; letter-spacing: 0.03em; color: #4a5d68; }
       .gift-text em { font-family: var(--serif); font-style: italic; font-weight: 600; font-size: 1.12em; color: #27404f; }
       .gift-btn {
-        display: inline-flex; align-items: center; justify-content: center; gap: 11px;
-        width: min(400px, 100%); min-height: 52px; padding: 13px 30px;
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        flex: none; min-height: 44px; padding: 9px 20px;
         border-radius: 2px;
         background: #223c4b;
         border: 1px solid rgba(176, 141, 79, 0.65);
-        color: #f4efe4; font-size: 0.82rem; font-weight: 500;
-        letter-spacing: 0.18em; text-transform: uppercase;
+        color: #f4efe4; font-size: 0.72rem; font-weight: 500;
+        letter-spacing: 0.14em; text-transform: uppercase;
         text-decoration: none;
         transition: background 0.25s ease;
       }
       .gift-btn:hover { background: #2c4d5f; }
       @media (min-width: 760px) {
-        .gift-in {
-          flex-direction: row; justify-content: space-between;
-          gap: 36px; padding-top: 28px; padding-bottom: 28px;
-          text-align: left;
-        }
-        .gift-btn { width: auto; flex: none; }
+        .gift-in { gap: 8px 28px; padding-top: 10px; padding-bottom: 10px; }
+        .gift-text { font-size: 1rem; white-space: nowrap; }
+        .gift-btn { min-height: 38px; padding: 7px 18px; }
       }
 
       /* ---------- hero ---------- */
@@ -643,11 +640,11 @@
     <section class="gift-banner" aria-label="Guia gratuito O Axé da Criação">
       <div class="wrap gift-in">
         <p class="gift-text">
-          <strong>Seu presente está aqui</strong>
+          <strong>Seu presente está aqui 🤍</strong>
           <span>Baixe o guia <em>O Axé da Criação</em> gratuitamente</span>
         </p>
         <a class="gift-btn" href="/o-axe-da-criacao-2027.pdf" download>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10 5.5 5.5L17.5 10"/><path d="M4 20h16"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10 5.5 5.5L17.5 10"/><path d="M4 20h16"/></svg>
           Baixar meu guia gratuito
         </a>
       </div>
