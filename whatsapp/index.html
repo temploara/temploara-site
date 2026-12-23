@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abrindo o WhatsApp — Templo Ara</title><meta name="robots" content="noindex">
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#1a0b10;color:#f3e9dc;font-family:Georgia,serif;text-align:center;padding:24px;box-sizing:border-box}p{font-family:system-ui,sans-serif;color:#d8c9b8}a{display:inline-block;padding:13px 28px;border:1px solid #c9a35c;color:#e8cf9a;text-decoration:none;border-radius:999px;font-family:system-ui,sans-serif}</style></head>
+<body><div><p>Abrindo o WhatsApp…</p><a id="ir" href="https://wa.me/5511934552885">Abrir WhatsApp</a></div>
+<script>
+var q=new URLSearchParams(location.search);
+var destino=q.get('catalogo')?'https://wa.me/c/5511934552885':'https://wa.me/5511934552885'+(q.get('text')?'?text='+encodeURIComponent(q.get('text')):'');
+document.getElementById('ir').href=destino;
+setTimeout(function(){window.location.href=destino;},900);
+</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fb13df81b6af47b59aa5467e2688ad1c"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
