@@ -86,14 +86,18 @@
       }
       .top-cta:hover { border-color: var(--gold); background: rgba(176,141,79,0.08); }
       .top-cta .lbl-short { display: none; }
+      @media (max-width: 1100px) {
+        .top-cta { padding: 9px 12px; font-size: 0.68rem; letter-spacing: 0.09em; }
+        .top-cta .lbl-full { display: none; }
+        .top-cta .lbl-short { display: inline; }
+      }
       @media (max-width: 759px) {
         .brand .b1 { font-size: 0.88rem; letter-spacing: 0.14em; }
         .brand .b2 { letter-spacing: 0.34em; }
-        .topbar .wrap { gap: 10px; }
-        .top-ctas { gap: 7px; }
-        .top-cta { min-height: 40px; padding: 8px 10px; gap: 6px; font-size: 0.68rem; letter-spacing: 0.08em; }
-        .top-cta .lbl-full { display: none; }
-        .top-cta .lbl-short { display: inline; }
+        .topbar .wrap { flex-wrap: wrap; gap: 8px 10px; padding-top: 9px; padding-bottom: 9px; }
+        .top-ctas { order: 2; width: 100%; gap: 7px; }
+        .top-cta { flex: 1 1 0; justify-content: center; min-height: 40px; padding: 8px 6px; gap: 6px; font-size: 0.66rem; letter-spacing: 0.05em; }
+        .top-cta svg { width: 15px; height: 15px; flex: none; }
       }
 
       /* ---------- gift banner ---------- */
@@ -673,9 +677,13 @@
             <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.81-1.96-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.69.31-.24.25-.92.9-.92 2.2 0 1.29.94 2.54 1.07 2.72.13.18 1.85 2.83 4.49 3.97.63.27 1.12.43 1.5.56.63.2 1.2.17 1.66.1.5-.08 1.47-.6 1.72-1.18.25-.58.25-1.07.17-1.18-.07-.1-.27-.16-.52-.28"/></svg>
             <span class="lbl-full">WhatsApp Sacerdotisa Daiane</span><span class="lbl-short">Daiane</span>
           </a>
-          <a class="top-cta" href="https://wa.me/5511981470708?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta%20particular%20com%20o%20Thiago." target="_blank" rel="noopener" aria-label="WhatsApp Thiago">
+          <a class="top-cta" href="https://wa.me/5511981470708?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta%20particular%20com%20o%20Thiago." target="_blank" rel="noopener" aria-label="WhatsApp Thiago — consulta particular">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.81-1.96-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.69.31-.24.25-.92.9-.92 2.2 0 1.29.94 2.54 1.07 2.72.13.18 1.85 2.83 4.49 3.97.63.27 1.12.43 1.5.56.63.2 1.2.17 1.66.1.5-.08 1.47-.6 1.72-1.18.25-.58.25-1.07.17-1.18-.07-.1-.27-.16-.52-.28"/></svg>
-            <span class="lbl-full">WhatsApp Thiago</span><span class="lbl-short">Thiago</span>
+            <span class="lbl-full">Thiago — Consulta particular</span><span class="lbl-short">Thiago · Consulta</span>
+          </a>
+          <a class="top-cta" href="https://wa.me/5511970894128?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20fazer%20uma%20pergunta%20na%20live%20do%20TikTok%20com%20o%20Thiago." target="_blank" rel="noopener" aria-label="WhatsApp Thiago — live no TikTok">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.81-1.96-.21-.51-.43-.44-.59-.45h-.5c-.17 0-.45.06-.69.31-.24.25-.92.9-.92 2.2 0 1.29.94 2.54 1.07 2.72.13.18 1.85 2.83 4.49 3.97.63.27 1.12.43 1.5.56.63.2 1.2.17 1.66.1.5-.08 1.47-.6 1.72-1.18.25-.58.25-1.07.17-1.18-.07-.1-.27-.16-.52-.28"/></svg>
+            <span class="lbl-full">Thiago — Live TikTok</span><span class="lbl-short">Thiago · Live</span>
           </a>
         </nav>
       </div>
