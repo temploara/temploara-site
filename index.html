@@ -983,5 +983,30 @@
       </div>
     </footer>
   <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fb13df81b6af47b59aa5467e2688ad1c"}'></script><!-- End Cloudflare Web Analytics -->
+
+    <button id="menu-btn" aria-label="Abrir menu" aria-expanded="false" style="position:fixed;top:14px;right:14px;z-index:999;width:46px;height:46px;border-radius:12px;border:1px solid #c9a35c;background:#1a0b10ee;color:#e8cf9a;font-size:22px;cursor:pointer;line-height:1">☰</button>
+    <nav id="menu-drawer" aria-label="Menu do site" style="position:fixed;top:0;right:-320px;width:min(300px,85vw);height:100dvh;z-index:998;background:#1d0c13f5;border-left:1px solid #c9a35c66;padding:76px 26px 26px;transition:right .3s ease;overflow-y:auto">
+      <div style="font-family:Georgia,serif;letter-spacing:.16em;color:#e8cf9a;margin-bottom:18px">TEMPLO ARA</div>
+      <a class="menu-link" href="/">Início</a>
+      <a class="menu-link" href="/magias-coletivas/">✨ Magias Coletivas — entrega 28/12</a>
+      <a class="menu-link" href="/download/">🤍 Guia gratuito O Axé da Criação</a>
+      <a class="menu-link" href="#h-quem-somos">Quem somos</a>
+      <a class="menu-link" href="#h-atendimentos">Consultas e atendimentos</a>
+      <a class="menu-link" href="#magias">Magias individuais e coletivas</a>
+      <a class="menu-link" href="/whatsapp/?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20minha%20consulta%20com%20a%20Sacerdotisa%20Daiane.">WhatsApp Sacerdotisa Daiane</a>
+      <a class="menu-link" href="/whatsapp-thiago-live/?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20fazer%20uma%20pergunta%20na%20live%20do%20TikTok%20com%20o%20Thiago.">Thiago — Live TikTok</a>
+      <a class="menu-link" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20consulta%20particular%20com%20o%20Thiago.">Thiago — Consulta particular</a>
+      <a class="menu-link" href="https://www.instagram.com/sacerdotisa.daiane" target="_blank" rel="noopener">Instagram @sacerdotisa.daiane</a>
+      <a class="menu-link" href="https://www.tiktok.com/@sacerdotisa.daiane" target="_blank" rel="noopener">TikTok @sacerdotisa.daiane</a>
+      <a class="menu-link" href="https://www.youtube.com/@sacerdotisa.daiane" target="_blank" rel="noopener">YouTube @sacerdotisa.daiane</a>
+    </nav>
+    <style>.menu-link{display:block;color:#f3e9dc;text-decoration:none;padding:13px 2px;border-bottom:1px solid #ffffff1a;font-size:1rem}.menu-link:hover{color:#e8cf9a}</style>
+    <script>
+    (function(){var b=document.getElementById('menu-btn'),d=document.getElementById('menu-drawer'),open=false;
+    function toggle(v){open=v;d.style.right=open?'0':'-320px';b.textContent=open?'✕':'☰';b.setAttribute('aria-expanded',open);}
+    b.addEventListener('click',function(e){e.stopPropagation();toggle(!open);});
+    d.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){toggle(false);});});
+    document.addEventListener('click',function(e){if(open&&!d.contains(e.target))toggle(false);});})();
+    </script>
 </body>
 </html>
