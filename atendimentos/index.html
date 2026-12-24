@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atendimentos — Templo Ara</title>
+<meta name="description" content="Atendimentos do Templo Ara: consultas oraculares com a Sacerdotisa Daiane e com Thiago Bonatto, e terapias integrativas com Silvana Menezes.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(100% 520px at 50% -120px,rgba(143,29,44,.6),transparent 70%),linear-gradient(180deg,#3d0812,#2a060d 45%,#20040a);color:#f7ecd4;font-family:system-ui,-apple-system,sans-serif;line-height:1.65}
+.wrap{max-width:980px;margin:0 auto;padding:28px 20px 60px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-family:Georgia,serif;letter-spacing:.18em;color:#e8c87a;text-decoration:none}
+h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(1.9rem,5vw,3rem);margin:34px 0 6px;color:#f3dfae}
+h2{font-family:Georgia,serif;font-weight:normal;color:#e8c87a;margin:44px 0 6px;font-size:1.6rem}
+.sub{color:#ecd9b8;font-size:1.05rem}.gold{color:#e8c87a}
+.badge{display:inline-block;border:1px solid #c9a35c;color:#f3dfae;background:rgba(201,163,92,.1);border-radius:999px;padding:6px 16px;margin:14px 8px 0 0;font-size:.92rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin-top:16px}
+.card{background:linear-gradient(160deg,#f9efdb,#f1dfba);border:1px solid #c9a35c;border-radius:20px;box-shadow:0 14px 34px rgba(0,0,0,.4);padding:22px;display:flex;flex-direction:column}
+.card h3{font-family:Georgia,serif;color:#7a1220;font-weight:600;margin:0 0 8px;font-size:1.25rem}
+.card p{color:#5a2a30;font-size:.96rem;margin:0 0 10px}
+.card{color:#5a2a30}
+.card ul{color:#5a2a30;font-size:.96rem;margin:0 0 12px;padding-left:20px}
+.card li{color:#5a2a30;margin-bottom:4px}
+.card .preco{font-family:Georgia,serif;color:#7a1220;font-weight:700;font-size:1.05rem}
+.card .btn{margin-top:auto;align-self:flex-start}
+.btn{display:inline-block;margin-top:10px;padding:11px 22px;border:1px solid #a97c2f;color:#7a1220;background:rgba(201,163,92,.14);font-weight:600;text-decoration:none;border-radius:999px}
+.btn:hover{background:linear-gradient(135deg,#e8c87a,#c9a35c);color:#3d0a12}
+.top .btn{border-color:#c9a35c;color:#e8c87a;background:transparent}
+.box{background:linear-gradient(175deg,#4a101c,#360a12);border:1px solid rgba(201,163,92,.45);border-radius:22px;padding:24px;margin-top:16px}
+.box li{margin-bottom:8px}
+.pix{font-size:1.3rem;letter-spacing:.06em;color:#f9efdb;background:#20040a;border:1px dashed #c9a35c;border-radius:12px;padding:14px;text-align:center}
+footer{margin-top:50px;color:#cdb28a;font-size:.9rem;text-align:center}
+.card-img{display:block;width:calc(100% + 44px);max-width:none;height:180px;object-fit:cover;margin:-22px -22px 16px;border-radius:19px 19px 0 0}
+@media(min-width:700px){.card-img{height:200px}}
+
+.colabore{text-align:center}
+.colabore h2{margin-top:0}
+.colabore .pix-chave{font-family:Georgia,serif;font-size:clamp(1.05rem,3.5vw,1.35rem);letter-spacing:.04em;color:#f9efdb;background:#20040a;border:1px dashed #c9a35c;border-radius:12px;padding:14px;margin:16px auto 6px;max-width:460px;word-break:break-all}
+.colabore .banco{color:#ecd9b8;font-size:.95rem;margin:0 0 6px}
+.colabore .copiar{display:inline-block;margin-top:10px;padding:12px 26px;border:1px solid #e8c87a;color:#3d0a12;background:linear-gradient(135deg,#e8c87a,#c9a35c);font-weight:700;font-size:1rem;border-radius:999px;cursor:pointer;font-family:inherit}
+.colabore .copiar:hover{filter:brightness(1.06)}
+.colabore .aviso{color:#ecd9b8;font-size:.95rem;margin:14px auto 0;max-width:640px}
+
+.terapias-intro{display:grid;grid-template-columns:minmax(220px,320px) 1fr;gap:24px;align-items:center;margin-top:16px}
+.terapias-foto{width:100%;height:100%;max-height:460px;object-fit:cover;object-position:center 22%;border:1px solid #c9a35c;border-radius:22px;box-shadow:0 14px 34px rgba(0,0,0,.4)}
+.terapias-intro h3{font-family:Georgia,serif;color:#f3dfae;font-weight:normal;font-size:1.45rem;margin:0 0 8px}
+.terapias-intro p{color:#ecd9b8;margin:0 0 10px}
+.terapias-aviso{color:#ecd9b8;font-size:.95rem;margin:16px 0 0}
+@media(max-width:680px){.terapias-intro{grid-template-columns:1fr}.terapias-foto{max-height:420px}}
+
+.abas{position:sticky;top:10px;z-index:20;display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 8px;padding:12px;background:rgba(42,6,13,.92);border:1px solid rgba(201,163,92,.55);border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.35);backdrop-filter:blur(6px)}
+.abas a{flex:1 1 180px;text-align:center;padding:11px 16px;border:1px solid #c9a35c;border-radius:999px;color:#f3dfae;text-decoration:none;font-weight:600;background:rgba(201,163,92,.08)}
+.abas a:hover{background:linear-gradient(135deg,#e8c87a,#c9a35c);color:#3d0a12}
+.pessoa{scroll-margin-top:96px;margin-top:54px;padding-top:30px;border-top:1px solid rgba(201,163,92,.45)}
+.pessoa>h2{margin-top:0;font-size:clamp(1.7rem,4vw,2.3rem);color:#f3dfae}
+@media(max-width:680px){.abas{border-radius:24px}.abas a{flex-basis:100%}.pessoa{scroll-margin-top:210px}}
+
+/* lista-atendimentos 2026-12-24: imagem a esquerda, descricao ao lado */
+.grid{display:flex;flex-direction:column;gap:14px;margin-top:16px}
+.card{flex-direction:row;padding:0;overflow:hidden;align-items:stretch}
+.card-img{width:190px;flex:0 0 190px;height:auto;min-height:100%;margin:0;border-radius:0;object-fit:cover}
+.card-thumb{width:190px;flex:0 0 190px;display:flex;align-items:center;justify-content:center;font-size:3rem;background:radial-gradient(120% 120% at 30% 20%,#7a1220,#3d0812);border-right:1px solid #c9a35c}
+.card-body{flex:1;min-width:0;padding:20px 22px;display:flex;flex-direction:column}
+.card-body .btn{margin-top:auto;align-self:flex-start}
+.card-body p:last-of-type{margin-bottom:14px}
+@media(max-width:680px){
+ .card-img,.card-thumb{width:118px;flex-basis:118px}
+ .card-thumb{font-size:2.1rem}
+ .card-body{padding:15px 16px}
+ .card h3{font-size:1.08rem}
+ .card p{font-size:.92rem}
+ .terapias-foto{max-height:300px}
+}
+@media(max-width:420px){
+ .card-img,.card-thumb{width:94px;flex-basis:94px}
+ .btn{padding:10px 16px}
+}
+</style>
+<style id="menu-fixo-2026-12-24">
+.site-nav{position:sticky;top:0;z-index:900;background:rgba(32,4,10,.96);backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,163,92,.45)}
+.site-nav-inner{max-width:1120px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:18px}
+.site-nav .marca{font-family:Georgia,serif;letter-spacing:.16em;color:#e8c87a;text-decoration:none;white-space:nowrap;font-size:.95rem}
+.site-nav nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.site-nav nav::-webkit-scrollbar{display:none}
+.site-nav nav a{color:#f7ecd4;text-decoration:none;white-space:nowrap;padding:8px 12px;border-radius:999px;font-size:.95rem}
+.site-nav nav a:hover{color:#e8c87a}
+.site-nav nav a[aria-current="page"]{background:rgba(201,163,92,.18);color:#f3dfae;border:1px solid rgba(201,163,92,.55);padding:7px 11px}
+@media(max-width:720px){.site-nav-inner{flex-direction:column;align-items:flex-start;gap:4px;padding:10px 12px}.site-nav nav{width:100%}.site-nav nav a{padding:7px 10px;font-size:.92rem}}
+.site-footer{margin-top:56px;border-top:1px solid rgba(201,163,92,.4);background:rgba(20,2,7,.55);color:#e9d7b4;text-align:center;padding:34px 20px 42px;font-size:.95rem;line-height:1.7}
+.site-footer .f-marca{font-family:Georgia,serif;letter-spacing:.16em;color:#e8c87a;font-size:1.05rem}
+.site-footer a{color:#f3dfae;text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
+.site-footer .f-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin:14px auto;max-width:900px}
+.site-footer .f-cnpj{color:#cdb28a;font-size:.88rem}
+</style>
+</head><body>
+<header class="site-nav"><div class="site-nav-inner"><a class="marca" href="/">TEMPLO ARA</a><nav aria-label="Menu principal"><a href="/">Início</a><a href="/atendimentos/" aria-current="page">Atendimentos</a><a href="/magias-coletivas/">Magias Coletivas</a><a href="/duvidas/">Dúvidas</a><a href="/criacao/">Guia gratuito</a></nav></div></header><div class="wrap">
+<h1>Atendimentos — Templo Ara</h1>
+<nav class="abas" aria-label="Atendimentos por pessoa">
+<a href="#daiane">Sacerdotisa Daiane</a>
+<a href="#thiago">Thiago Bonatto</a>
+<a href="#silvana">Silvana Menezes</a>
+</nav>
+
+<section class="pessoa" id="daiane" aria-labelledby="h-daiane">
+<h2 id="h-daiane">Daiane Menezes Bonatto</h2>
+<div class="box terapias-intro">
+<img class="terapias-foto" src="/atendimentos/img/sacerdotisa-daiane.jpg" alt="Sacerdotisa Daiane — Templo Ara" loading="lazy">
+<div>
+
+<p>Sacerdotisa na linha de Umbanda, exerce trabalhos também na linha de Quimbanda. Mãe de santo, médium de incorporação e sensitiva, magista, reikiana e oraculista — Baralho Cigano, Mesa Real, Baralho de Maria Padilha, Tarô e Búzios de Exu.</p><p>Bisneta do <b>Senhor João Braz</b>, muito conhecido no interior de Minas como benzedeiro, curandeiro e rezador. Fazia magias e encantamentos com rezas próprias e conhecimentos ancestrais, adquiridos dos seus ancestrais, ao longo da vida e através dos guias espirituais. Também é neta do <b>Senhor Geraldo de Menezes</b>, patriarca que recebia revelações diretas da espiritualidade para a condução da vida de muitas pessoas.</p>
+<p>Casada com <b>Thiago Bonatto</b>, juntos estão à frente do <b>Templo Ara</b>, conduzindo as consultas e as magias da casa com seriedade, respeito e fundamento.</p>
+</div>
+</div>
+
+<span class="badge">Foto e áudio</span><span class="badge">Videochamada</span><span class="badge">Atendimento por ordem de chegada</span>
+
+<h2>Sem agendamento — foto e áudio</h2>
+<p class="sub">Você pede pelo WhatsApp, envia os dados e recebe a sua consulta em foto e áudio em até <b>3 dias úteis</b>, por ordem de chegada.</p>
+<h3 style="font-family:Georgia,serif;color:#f3dfae;font-weight:normal;font-size:1.35rem;margin:28px 0 4px">Perguntas Avulsas</h3><p class="sub">Para quando você tem uma dúvida objetiva e precisa de direção. Escolha a tiragem: você envia a sua pergunta e recebe a leitura das cartas com foto e áudio, explicada com calma e fundamento.</p><div class="grid"><article class="card"><img class="card-img" src="/atendimentos/img/3-cartas-passado-presente-e-futuro.jpg" alt="3 cartas — Passado, presente e futuro — Templo Ara" loading="lazy"><div class="card-body"><h3>3 cartas — Passado, presente e futuro</h3><p class="preco">R$ 30 · 1 pergunta<br>R$ 80 · 3 perguntas</p><p>Uma carta para cada tempo da questão: o que vem do <b>passado</b>, como está o <b>presente</b> e a tendência do <b>futuro</b>. Direta e objetiva, para uma dúvida pontual.</p><a class="btn" href="/whatsapp/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20Perguntas%20Avulsas%20%E2%80%94%203%20cartas%20%28passado%2C%20presente%20e%20futuro%29.%0A%0AQuantidade%20de%20perguntas%20%281%20ou%203%29%3A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0AOutra%20pessoa%20envolvida%20%28nome%20completo%20e%20data%20de%20nascimento%2C%20ou%20o%20que%20ela%20%C3%A9%20para%20mim%29%3A%0APergunta%28s%29%3A%0AContexto%20breve%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/6-cartas-mais-contexto-da-situacao.jpg" alt="6 cartas — Mais contexto da situação — Templo Ara" loading="lazy"><div class="card-body"><h3>6 cartas — Mais contexto da situação</h3><p class="preco">R$ 40 · 1 pergunta<br>R$ 100 · 3 perguntas</p><p>Seis cartas para olhar a situação com mais contexto: o que está por trás da questão e o caminho que se apresenta, além da resposta direta.</p><a class="btn" href="/whatsapp/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20Perguntas%20Avulsas%20%E2%80%94%206%20cartas.%0A%0AQuantidade%20de%20perguntas%20%281%20ou%203%29%3A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0AOutra%20pessoa%20envolvida%20%28nome%20completo%20e%20data%20de%20nascimento%2C%20ou%20o%20que%20ela%20%C3%A9%20para%20mim%29%3A%0APergunta%28s%29%3A%0AContexto%20breve%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/9-cartas-leitura-por-tema.jpg" alt="9 cartas — Leitura por tema — Templo Ara" loading="lazy"><div class="card-body"><h3>9 cartas — Leitura por tema</h3><p class="preco">R$ 60 · 1 pergunta<br>R$ 150 · 3 perguntas</p><p>Você pode pedir um aconselhamento para uma área específica da sua vida — amor, trabalho, dinheiro, saúde, espiritualidade — ou fazer uma pergunta para ser observada com mais profundidade. Leitura em foto e áudio.</p><a class="btn" href="/whatsapp/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20Perguntas%20Avulsas%20%E2%80%94%209%20cartas.%0A%0AQuantidade%20de%20perguntas%20%281%20ou%203%29%3A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0AOutra%20pessoa%20envolvida%20%28nome%20completo%20e%20data%20de%20nascimento%2C%20ou%20o%20que%20ela%20%C3%A9%20para%20mim%29%3A%0ATema%2F%C3%A1rea%20ou%20pergunta%28s%29%3A%0AContexto%20breve%3A">Pedir pelo WhatsApp</a></div></article></div><h3 style="font-family:Georgia,serif;color:#f3dfae;font-weight:normal;font-size:1.35rem;margin:34px 0 4px">Outras consultas sem agendamento</h3><div class="grid"><article class="card"><img class="card-img" src="/atendimentos/img/templo-de-afrodite.jpg" alt="Templo de Afrodite — Templo Ara" loading="lazy"><div class="card-body"><h3>Templo de Afrodite</h3><p class="preco">R$ 120</p><p>Leitura voltada ao amor e aos sentimentos. De cada lado da tiragem, são <b>duas cartas para os pensamentos, duas para os sentimentos e duas para as intenções</b> — você de um lado, a outra pessoa do outro.</p><p>No centro, <b>três cartas de conselho</b>; embaixo, <b>três cartas da tendência da relação</b>. Para entender o que cada um pensa, sente e pretende — e para onde essa história caminha — com a leitura completa enviada em foto e áudio.</p><a class="btn" href="/whatsapp/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20a%20consulta%20Templo%20de%20Afrodite.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0AOutra%20pessoa%20envolvida%20%28nome%20completo%20e%20data%20de%20nascimento%2C%20ou%20o%20que%20ela%20%C3%A9%20para%20mim%29%3A%0AContexto%20breve%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/avaliacao-espiritual-para-magia.jpg" alt="Avaliação Espiritual para Magia — Templo Ara" loading="lazy"><div class="card-body"><h3>Avaliação Espiritual para Magia</h3><p class="preco">R$ 200</p><p>Antes de qualquer trabalho, é preciso avaliar. Nesta consulta, a Sacerdotisa Daiane faz a <b>avaliação espiritual do seu caso</b> e orienta <b>qual trabalho é o mais indicado</b> para a sua situação.</p><p>É o caminho certo para quem sente que precisa de ajuda espiritual, mas não sabe por onde começar — ou para quem já fez trabalhos e não viu resultado. Você recebe a avaliação e a orientação em foto e áudio.</p><a class="btn" href="/whatsapp/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20a%20Avalia%C3%A7%C3%A3o%20Espiritual%20para%20Magia.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0AOutra%20pessoa%20envolvida%20%28nome%20completo%20e%20data%20de%20nascimento%2C%20ou%20o%20que%20ela%20%C3%A9%20para%20mim%29%3A%0AContexto%20breve%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/andamento-de-magia-realizada.jpg" alt="Andamento de Magia Realizada — Templo Ara" loading="lazy"><div class="card-body"><h3>Andamento de Magia Realizada</h3><p class="preco">R$ 120</p><p>Você já fez uma magia e quer saber como ela está? Esta leitura mostra o <b>andamento do trabalho</b>, <b>o que a magia está trabalhando</b> neste momento e a <b>projeção</b> do que vem pela frente.</p><p>Para acompanhar o seu trabalho com clareza, entender os movimentos que já aconteceram e o que ainda está em curso. Enviada em foto e áudio.</p><a class="btn" href="/whatsapp/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20a%20consulta%20de%20Andamento%20de%20Magia%20Realizada.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0AOutra%20pessoa%20envolvida%20%28nome%20completo%20e%20data%20de%20nascimento%2C%20ou%20o%20que%20ela%20%C3%A9%20para%20mim%29%3A%0AContexto%20breve%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/mandala-anual-2027.jpg" alt="Mandala Anual 2027 — Templo Ara" loading="lazy"><div class="card-body"><h3>Mandala Anual 2027</h3><p class="preco">R$ 297</p><p>A leitura do seu ano inteiro. A Mandala Anual mostra a <b>energia de cada mês de 2027</b>, para você se preparar, escolher os melhores momentos e atravessar o ano com direção.</p><p>Você recebe a <b>foto da mandala</b> e um <b>resumo</b> da leitura, para guardar e consultar ao longo do ano.</p><a class="btn" href="/whatsapp/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20a%20Mandala%20Anual%202027.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0AOutra%20pessoa%20envolvida%20%28nome%20completo%20e%20data%20de%20nascimento%2C%20ou%20o%20que%20ela%20%C3%A9%20para%20mim%29%3A%0AContexto%20breve%3A">Pedir pelo WhatsApp</a></div></article></div>
+
+<h2>Com agendamento — videochamada ou foto e áudio</h2>
+<p class="sub">Consulta ao vivo com a Sacerdotisa Daiane, em horário agendado pelo WhatsApp. Valores à vista ou parcelados no cartão.</p>
+<div class="grid"><article class="card"><img class="card-img" src="/atendimentos/img/consulta-livre.jpg" alt="Consulta Livre — Templo Ara" loading="lazy"><div class="card-body"><h3>Consulta Livre — 30 minutos</h3><p class="preco">R$ 277 à vista · 3x de R$ 99,27</p><p>Consulta de 30 minutos, por videochamada ou foto e áudio, com a Sacerdotisa Daiane, com tema livre: <b>cotidiano, vida pessoal, amor, finanças, saúde e conselhos</b>.</p><p>Você traz as suas questões e a leitura é feita ao vivo, com espaço para perguntar e entender cada carta. Ideal para quem quer uma visão geral e orientação direta.</p><a class="btn" href="/whatsapp/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20a%20Consulta%20Livre%20de%2030%20minutos.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0AOutra%20pessoa%20envolvida%20%28nome%20completo%20e%20data%20de%20nascimento%2C%20ou%20o%20que%20ela%20%C3%A9%20para%20mim%29%3A%0AContexto%20breve%3A">Agendar pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/confirmacao-de-entidades.jpg" alt="Confirmação de Entidades — Templo Ara" loading="lazy"><div class="card-body"><h3>Confirmação de Entidades e Orientação ao Culto — 40 a 45 minutos</h3><p class="preco">Foto e áudio: R$ 377 à vista · 3x de R$ 135,11<br>Videochamada: R$ 477 à vista</p><p>Consulta de 40 a 45 minutos, por <b>foto e áudio</b> ou por <b>videochamada</b> (R$ 100 a mais, com horário reservado na agenda), com <b>cartas e búzios de Exu</b>. Nela, eu confirmo os <b>orixás</b> e os <b>guardiões — Exu e Pombagira</b> — que caminham com você. Se alguma outra entidade se apresentar, ela também pode ser revelada.</p><p>E você recebe a <b>orientação da forma de cultuar</b>: qual a <b>cor da vela</b>, qual a <b>bebida</b>, qual a <b>oferenda</b>, qual o <b>ponto de força</b> — e se existe <b>ligação hereditária, de ancestralidade</b>, ou não. Para quem sente a presença da espiritualidade e quer conduzir o seu culto com fundamento e responsabilidade.</p><a class="btn" href="/whatsapp/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20a%20Confirma%C3%A7%C3%A3o%20de%20Entidades%20e%20Orienta%C3%A7%C3%A3o%20ao%20Culto.%0A%0AFormato%20%28foto%2F%C3%A1udio%20R%24%20377%20ou%20videochamada%20R%24%20477%29%3A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0AOutra%20pessoa%20envolvida%20%28nome%20completo%20e%20data%20de%20nascimento%2C%20ou%20o%20que%20ela%20%C3%A9%20para%20mim%29%3A%0AContexto%20breve%3A">Agendar pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/mesa-real-completa.jpg" alt="Mesa Real Completa — Templo Ara" loading="lazy"><div class="card-body"><h3>Mesa Real Completa — 50 minutos a 1 hora</h3><p class="preco">R$ 577 à vista · 3x de R$ 206,79</p><p>A leitura mais completa: consulta de 50 minutos a 1 hora, por videochamada ou foto e áudio, com a Mesa Real aberta sobre todas as áreas da sua vida — <b>pessoal, amorosa, familiar, profissional, financeira, espiritual e saúde</b>.</p><p>Com espaço para as suas perguntas ao longo da consulta. Para quem quer enxergar o todo, entender os caminhos e sair com direção clara.</p><a class="btn" href="/whatsapp/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20a%20Mesa%20Real%20Completa%20de%2050%20minutos.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0AOutra%20pessoa%20envolvida%20%28nome%20completo%20e%20data%20de%20nascimento%2C%20ou%20o%20que%20ela%20%C3%A9%20para%20mim%29%3A%0AContexto%20breve%3A">Agendar pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/mesa-real-confirmacao.jpg" alt="Mesa Real + Confirmação — Templo Ara" loading="lazy"><div class="card-body"><h3>Mesa Real + Confirmação de Entidades — até 1 hora e meia</h3><p class="preco">R$ 997 à vista · 10x de R$ 125,12</p><p>A consulta mais completa do Templo Ara, de até 1 hora e meia, por videochamada ou foto e áudio: a <b>Mesa Real Completa</b> somada à <b>Confirmação de Entidades e Orientação ao Culto</b>, com cartas e búzios de Exu.</p><p>Na confirmação, eu revelo os <b>orixás</b> e os <b>guardiões — Exu e Pombagira</b> — que caminham com você; se alguma outra entidade se apresentar, ela também pode ser revelada. E você recebe a <b>orientação da forma de cultuar</b>: qual a <b>cor da vela</b>, qual a <b>bebida</b>, qual a <b>oferenda</b>, qual o <b>ponto de força</b> — e se existe <b>ligação hereditária, de ancestralidade</b>, ou não.</p><p>Você enxerga todas as áreas da sua vida e, ao mesmo tempo, confirma quem caminha com você e como cuidar dessa relação. Para quem está pronto para olhar a própria vida e a própria espiritualidade por inteiro.</p><a class="btn" href="/whatsapp/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20a%20Mesa%20Real%20%2B%20Confirma%C3%A7%C3%A3o%20de%20Entidades.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0AOutra%20pessoa%20envolvida%20%28nome%20completo%20e%20data%20de%20nascimento%2C%20ou%20o%20que%20ela%20%C3%A9%20para%20mim%29%3A%0AContexto%20breve%3A">Agendar pelo WhatsApp</a></div></article></div>
+
+<h2>Como pedir</h2>
+<div class="box">
+<ul>
+<li>Toque no botão da consulta escolhida — você cai direto no WhatsApp da Sacerdotisa Daiane.</li>
+<li>Envie o <b>nome completo e a data de nascimento de todas as pessoas envolvidas</b> na consulta.</li>
+<li>As <b>perguntas</b> são enviadas apenas nas <b>Perguntas Avulsas</b>; nas demais consultas, a leitura é feita a partir dos dados.</li>
+<li>Pagamento via Pix ou cartão por link de pagamento.</li>
+<li><b>Urgência:</b> acréscimo de R$ 100, conforme disponibilidade.</li>
+</ul>
+<p class="pix">Pix 11934552885<br><small>TEMPLO ARA LTDA</small></p>
+</div>
+
+</section>
+
+<section class="pessoa" id="thiago" aria-labelledby="h-thiago">
+<h2 id="h-thiago">Thiago Bonatto</h2>
+<p class="sub">Oraculista, atendimentos com <span class="gold">Baralho Cigano</span> e lives no TikTok de <span class="gold">segunda a sexta, às 12h e às 18h</span>.</p>
+<div class="box terapias-intro">
+<img class="terapias-foto" src="/atendimentos/img/thiago-bonatto-oraculista.jpg" alt="Thiago Bonatto, oraculista — Templo Ara" loading="lazy">
+<div>
+<h3>Thiago Bonatto</h3>
+<p>Oraculista, médium de incorporação e sensitivo, sacerdote em preparação. Atendimentos com Baralho Cigano e lives no TikTok de segunda a sexta, às 12h e às 18h.</p>
+<p>Neto de mãe de santo de Umbanda, carrega saberes ancestrais transmitidos através da sua espiritualidade e da sua linhagem sanguínea — herança que ele traz para cada atendimento. Casado com a <b>Sacerdotisa Daiane</b>, juntos estão à frente do <b>Templo Ara</b>.</p>
+</div>
+</div>
+<p class="sub">Prazo de entrega fora de live: até 48 horas.</p><h3 style="font-family:Georgia,serif;color:#f3dfae;font-weight:normal;font-size:1.35rem;margin:28px 0 4px">Perguntas e Combos</h3><p class="sub">Para uma dúvida objetiva: escolha a tiragem ou o combo de 3 perguntas e receba a leitura das cartas.</p><div class="grid"><article class="card"><img class="card-img" src="/atendimentos/img/pergunta-simples-3-cartas-thiago-bonatto-templo-ara.jpg" alt="Pergunta Simples — 3 cartas — Thiago Bonatto, Templo Ara" loading="lazy"><div class="card-body"><h3>Pergunta Simples — 3 cartas</h3><p class="preco">R$ 20</p><p>Uma pergunta respondida com a tiragem de 3 cartas.</p><a class="btn" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20o%20atendimento%20Pergunta%20Simples%20%283%20cartas%29%20%E2%80%94%20R%24%2020%20com%20o%20Thiago.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0APergunta/contexto%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/pergunta-aprofundada-6-cartas-thiago-bonatto-templo-ara.jpg" alt="Pergunta Aprofundada — 6 cartas — Thiago Bonatto, Templo Ara" loading="lazy"><div class="card-body"><h3>Pergunta Aprofundada — 6 cartas</h3><p class="preco">R$ 30</p><p>Uma pergunta respondida com mais aprofundamento, na tiragem de 6 cartas.</p><a class="btn" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20o%20atendimento%20Pergunta%20Aprofundada%20%286%20cartas%29%20%E2%80%94%20R%24%2030%20com%20o%20Thiago.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0APergunta/contexto%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/resposta-completa-9-cartas-thiago-bonatto-templo-ara.jpg" alt="Resposta Completa — 9 cartas — Thiago Bonatto, Templo Ara" loading="lazy"><div class="card-body"><h3>Resposta Completa — 9 cartas</h3><p class="preco">R$ 40</p><p>Uma pergunta respondida de forma completa, na tiragem de 9 cartas.</p><a class="btn" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20o%20atendimento%20Resposta%20Completa%20%289%20cartas%29%20%E2%80%94%20R%24%2040%20com%20o%20Thiago.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0APergunta/contexto%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/combo-3-perguntas-3-cartas-cada-thiago-bonatto-templo-ara.jpg" alt="Combo — 3 perguntas (3 cartas cada) — Thiago Bonatto, Templo Ara" loading="lazy"><div class="card-body"><h3>Combo — 3 perguntas (3 cartas cada)</h3><p class="preco">R$ 65</p><p>Três perguntas, cada uma respondida com a tiragem de 3 cartas.</p><a class="btn" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20o%20atendimento%20Combo%203%20perguntas%20%283%20cartas%20cada%29%20%E2%80%94%20R%24%2065%20com%20o%20Thiago.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0APergunta/contexto%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/combo-3-perguntas-6-cartas-cada-thiago-bonatto-templo-ara.jpg" alt="Combo — 3 perguntas (6 cartas cada) — Thiago Bonatto, Templo Ara" loading="lazy"><div class="card-body"><h3>Combo — 3 perguntas (6 cartas cada)</h3><p class="preco">R$ 75</p><p>Três perguntas, cada uma respondida com a tiragem de 6 cartas.</p><a class="btn" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20o%20atendimento%20Combo%203%20perguntas%20%286%20cartas%20cada%29%20%E2%80%94%20R%24%2075%20com%20o%20Thiago.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0APergunta/contexto%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/combo-3-perguntas-9-cartas-cada-thiago-bonatto-templo-ara.jpg" alt="Combo — 3 perguntas (9 cartas cada) — Thiago Bonatto, Templo Ara" loading="lazy"><div class="card-body"><h3>Combo — 3 perguntas (9 cartas cada)</h3><p class="preco">R$ 105</p><p>Três perguntas, cada uma respondida com a tiragem de 9 cartas.</p><a class="btn" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20o%20atendimento%20Combo%203%20perguntas%20%289%20cartas%20cada%29%20%E2%80%94%20R%24%20105%20com%20o%20Thiago.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0APergunta/contexto%3A">Pedir pelo WhatsApp</a></div></article></div>
+<h3 style="font-family:Georgia,serif;color:#f3dfae;font-weight:normal;font-size:1.35rem;margin:28px 0 4px">Métodos de leitura</h3><p class="sub">Leituras temáticas com o Baralho Cigano, para olhar uma área da vida com mais profundidade.</p><div class="grid"><article class="card"><img class="card-img" src="/atendimentos/img/leitura-de-amor-simples-thiago-bonatto-templo-ara.jpg" alt="Leitura de Amor Simples — Thiago Bonatto, Templo Ara" loading="lazy"><div class="card-body"><h3>Leitura de Amor Simples</h3><p class="preco">R$ 50</p><p>Método para ver os pensamentos, sentimentos e intenções na relação.</p><a class="btn" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20o%20atendimento%20Leitura%20de%20Amor%20Simples%20%E2%80%94%20R%24%2050%20com%20o%20Thiago.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0APergunta/contexto%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/leitura-de-amor-completa-thiago-bonatto-templo-ara.jpg" alt="Leitura de Amor Completa — Thiago Bonatto, Templo Ara" loading="lazy"><div class="card-body"><h3>Leitura de Amor Completa</h3><p class="preco">R$ 100</p><p>Método completo para ver os pensamentos, sentimentos e intenções na relação, com mais profundidade.</p><a class="btn" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20o%20atendimento%20Leitura%20de%20Amor%20Completa%20%E2%80%94%20R%24%20100%20com%20o%20Thiago.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0APergunta/contexto%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/leitura-de-magia-espiritual-simples-thiago-bonatto-templo-ara.jpg" alt="Leitura de Magia Espiritual Simples — Thiago Bonatto, Templo Ara" loading="lazy"><div class="card-body"><h3>Leitura de Magia Espiritual Simples</h3><p class="preco">R$ 50</p><p>Leitura específica para quem deseja olhar a parte espiritual e de magia da situação.</p><a class="btn" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20o%20atendimento%20Leitura%20de%20Magia%20Espiritual%20Simples%20%E2%80%94%20R%24%2050%20com%20o%20Thiago.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0APergunta/contexto%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/templo-de-afrodite-thiago-bonatto-templo-ara.jpg" alt="Templo de Afrodite — Thiago Bonatto, Templo Ara" loading="lazy"><div class="card-body"><h3>Templo de Afrodite</h3><p class="preco">R$ 85</p><p>Método feito para analisar pensamentos, sentimentos e intenções dos dois lados da relação.</p><a class="btn" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20o%20atendimento%20Templo%20de%20Afrodite%20%E2%80%94%20R%24%2085%20com%20o%20Thiago.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0APergunta/contexto%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/leitura-intuitiva-simples-6-cartas-thiago-bonatto-templo-ara.jpg" alt="Leitura Intuitiva Simples — 6 cartas — Thiago Bonatto, Templo Ara" loading="lazy"><div class="card-body"><h3>Leitura Intuitiva Simples — 6 cartas</h3><p class="preco">R$ 80</p><p>Deixe o baralho dizer: 6 cartas para o que você precisa ouvir.</p><a class="btn" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20o%20atendimento%20Leitura%20Intuitiva%20Simples%20%286%20cartas%29%20%E2%80%94%20R%24%2080%20com%20o%20Thiago.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0APergunta/contexto%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/leitura-intuitiva-completa-12-cartas-thiago-bonatto-templo-ara.jpg" alt="Leitura Intuitiva Completa — 12 cartas — Thiago Bonatto, Templo Ara" loading="lazy"><div class="card-body"><h3>Leitura Intuitiva Completa — 12 cartas</h3><p class="preco">R$ 150</p><p>Deixe o baralho dizer: 12 cartas, uma leitura intuitiva completa.</p><a class="btn" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20o%20atendimento%20Leitura%20Intuitiva%20Completa%20%2812%20cartas%29%20%E2%80%94%20R%24%20150%20com%20o%20Thiago.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0APergunta/contexto%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/leitura-por-tema-thiago-bonatto-templo-ara.jpg" alt="Leitura por Tema — Thiago Bonatto, Templo Ara" loading="lazy"><div class="card-body"><h3>Leitura por Tema</h3><p class="preco">R$ 100</p><p>Leitura destinada a um tema específico, avaliando aquela área da sua vida.</p><a class="btn" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20o%20atendimento%20Leitura%20por%20Tema%20%E2%80%94%20R%24%20100%20com%20o%20Thiago.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0APergunta/contexto%3A">Pedir pelo WhatsApp</a></div></article></div>
+<h3 style="font-family:Georgia,serif;color:#f3dfae;font-weight:normal;font-size:1.35rem;margin:28px 0 4px">Consulta por videochamada</h3><p class="sub">Consulta ao vivo com o Thiago, em horário agendado pelo WhatsApp.</p><div class="grid"><article class="card"><img class="card-img" src="/atendimentos/img/consulta-de-30-minutos-thiago-bonatto-templo-ara.jpg" alt="Consulta de 30 minutos — Thiago Bonatto, Templo Ara" loading="lazy"><div class="card-body"><h3>Consulta de 30 minutos</h3><p class="preco">R$ 255 · parcelado em até 2x</p><p>Videochamada de 30 minutos para as suas questões, com agendamento.</p><a class="btn" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20o%20atendimento%20Consulta%20por%20videochamada%20de%2030%20minutos%20%E2%80%94%20R%24%20255%20com%20o%20Thiago.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0APergunta/contexto%3A">Pedir pelo WhatsApp</a></div></article><article class="card"><img class="card-img" src="/atendimentos/img/consulta-de-60-minutos-thiago-bonatto-templo-ara.jpg" alt="Consulta de 60 minutos — Thiago Bonatto, Templo Ara" loading="lazy"><div class="card-body"><h3>Consulta de 60 minutos</h3><p class="preco">R$ 435 · parcelado em até 3x</p><p>Videochamada de 60 minutos, com mais tempo para aprofundar, com agendamento.</p><a class="btn" href="/whatsapp-thiago-consulta/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20o%20atendimento%20Consulta%20por%20videochamada%20de%2060%20minutos%20%E2%80%94%20R%24%20435%20com%20o%20Thiago.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0APergunta/contexto%3A">Pedir pelo WhatsApp</a></div></article></div>
+<h3 style="font-family:Georgia,serif;color:#f3dfae;font-weight:normal;font-size:1.35rem;margin:28px 0 4px">Perguntas na live do TikTok</h3><p class="sub">Lives de segunda a sexta, às 12h e às 18h.</p><div class="grid"><article class="card"><div class="card-thumb" aria-hidden="true"></div><div class="card-body"><h3>Valores da live</h3><p class="preco">A partir de R$ 5</p><p>Atendimento apenas online. Antes de pagar, confirme se estou disponível.</p><ul><li>Carta do dia — R$ 5</li><li>Uma resposta simples — R$ 15</li><li>Uma resposta profunda — R$ 25</li><li>Uma resposta completa — R$ 35</li><li>Leitura Casal: pensamentos, sentimentos e intenções — R$ 50</li><li>Leitura Magia: pensamento, sentimento e conselho — R$ 50</li><li>Leitura por tema — R$ 50</li></ul><p>Pagamento: Pix <b>11 97089-4128</b> (Templo Ara) · PayPal Thiago.pvt@hotmail.com, com acréscimo de 10%.</p><p>Para participar e fazer a sua pergunta, chame no WhatsApp da live: <b>11 97089-4128</b></p><a class="btn" href="/whatsapp-thiago-live/?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20fazer%20uma%20pergunta%20na%20live%20do%20TikTok%20com%20o%20Thiago.">Chamar no WhatsApp da live</a></div></article></div>
+</section>
+
+<section class="pessoa" id="silvana" aria-labelledby="h-silvana">
+<h2 id="h-silvana">Silvana Menezes — Terapias integrativas</h2>
+<p class="sub">Cuidado energético e alinhamento, com agendamento pelo WhatsApp.</p>
+<div class="box terapias-intro">
+<img class="terapias-foto" src="/atendimentos/img/silvana-menezes-terapeuta.jpg" alt="Silvana Menezes, terapeuta — Templo Ara" loading="lazy">
+<div>
+<h3>Silvana Menezes</h3>
+<p>Terapeuta com formação em terapias integrativas — Barras de Access, Reiki e ThetaHealing, a Silvana é mãe da Sacerdotisa Daiane e futura oraculista da casa. Conduz os atendimentos com acolhimento e seriedade.</p>
+<p>Um cuidado para quem busca leveza, equilíbrio e alinhamento energético — no seu tempo, com respeito ao seu momento.</p>
+</div>
+</div>
+<div class="grid">
+<article class="card"><img class="card-img" src="/atendimentos/img/reiki-a-distancia.jpg" alt="Reiki à distância — Templo Ara" loading="lazy"><div class="card-body"><h3>Reiki à distância</h3><p class="preco">R$ 120</p><p>Sessão de alinhamento energético para relaxamento e equilíbrio dos chakras, feita à distância, com agendamento.</p><p>Para acalmar a mente, soltar o peso do corpo e reorganizar a sua energia.</p><a class="btn" href="/whatsapp/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20Reiki%20%C3%A0%20dist%C3%A2ncia%20com%20a%20Silvana.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0AContexto%20breve%3A%0APer%C3%ADodo%20desejado%3A">Agendar pelo WhatsApp</a></div></article>
+<article class="card"><img class="card-img" src="/atendimentos/img/barras-de-access.jpg" alt="Barras de Access — Templo Ara" loading="lazy"><div class="card-body"><h3>Barras de Access</h3><p class="preco">R$ 150</p><p>Trabalho nos 32 pontos na cabeça ligados à liberação de crenças, padrões e pensamentos repetitivos, trazendo leveza mental.</p><p>Pode ser feito à distância para alinhamento energético, conforme a orientação da terapeuta.</p><a class="btn" href="/whatsapp/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20Barras%20de%20Access%20com%20a%20Silvana.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0AContexto%20breve%3A%0APer%C3%ADodo%20desejado%3A">Agendar pelo WhatsApp</a></div></article>
+<article class="card"><img class="card-img" src="/atendimentos/img/thetahealing.jpg" alt="ThetaHealing — Templo Ara" loading="lazy"><div class="card-body"><h3>ThetaHealing</h3><p class="preco">R$ 250</p><p>Sessão guiada para identificar e reprogramar crenças limitantes que travam áreas da sua vida.</p><p>Um mergulho conduzido com calma, para abrir espaço para novas escolhas e caminhos.</p><a class="btn" href="/whatsapp/?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20agendar%20ThetaHealing%20com%20a%20Silvana.%0A%0ANome%20completo%3A%0AData%20de%20nascimento%3A%0AContexto%20breve%3A%0APer%C3%ADodo%20desejado%3A">Agendar pelo WhatsApp</a></div></article>
+</div>
+<p class="terapias-aviso">As terapias energéticas são <b>complementares</b> e não substituem tratamento médico ou psicológico.</p>
+</section>
+
+<section class="box" aria-labelledby="h-historia">
+<h2 id="h-historia">Nossa história</h2>
+<p>A espiritualidade, na nossa casa, vem de família. O bisavô da Sacerdotisa Daiane — pai da avó materna dela — era conhecido como <b>Senhor João Braz</b>: curandeiro, benzedeiro e rezador, muito conhecido no interior de Minas, para onde o povo acudia em busca de reza, benção e cura.</p>
+<p>Esse caminho atravessou as gerações. A mãe da Sacerdotisa, <b>Silvana Menezes</b>, segue cuidando de pessoas nas terapias integrativas. E <b>Thiago Bonatto</b>, seu esposo e companheiro de templo, também carrega essa herança: é neto de mãe de santo de Umbanda.</p>
+<p>São três gerações de uma mesma raiz — é daí que vem o nome <b>Templo Ara — Raiz Ancestral</b>: fundamento que não começou agora, vem de quem veio antes.</p>
+</section>
+
+<section class="box colabore" aria-labelledby="h-colabore">
+<h2 id="h-colabore">Colabore com a casa</h2>
+<p>A <b>Ara Associação Raiz Ancestral</b> (CNPJ 64.850.277/0001-96) é o nosso projeto social, sem fins lucrativos. Quem mantém o Templo Ara são os nossos trabalhos — consultas e magias. A associação existe para o que é feito de forma gratuita: ajuda comunitária, materiais desenvolvidos e distribuídos sem custo, cursos e ações para a comunidade. Quem quiser colaborar com esse projeto pode doar <b>qualquer valor</b> via Pix — a chave é o próprio CNPJ da associação:</p>
+<p class="pix-chave">64.850.277/0001-96</p>
+<p class="banco">Ara Associação Raiz Ancestral · Banco Cora</p>
+<button type="button" class="copiar" data-pix="64.850.277/0001-96" onclick="copiarChavePix(this)">Copiar chave Pix</button>
+<p class="aviso">A doação é <b>voluntária</b> e separada de consultas e magias: doar não compra atendimento, e contratar consulta ou magia não exige doação. É só uma forma de fortalecer a casa. Muito axé! 🙏</p>
+</section>
+<script>
+function copiarChavePix(botao){
+  var chave=botao.getAttribute('data-pix');
+  function ok(){var t=botao.textContent;botao.textContent='Chave copiada ✓';setTimeout(function(){botao.textContent=t;},2500);}
+  function fallback(){
+    var ta=document.createElement('textarea');ta.value=chave;ta.setAttribute('readonly','');
+    ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);
+    ta.select();ta.setSelectionRange(0,ta.value.length);
+    try{if(document.execCommand('copy')){ok();}else{botao.textContent='Copie a chave acima';}}
+    catch(e){botao.textContent='Copie a chave acima';}
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(chave).then(ok).catch(fallback);
+  }else{fallback();}
+}
+</script>
+
+
+</div>
+<footer class="site-footer">
+  <div class="f-marca">TEMPLO ARA — Raiz Ancestral</div>
+  <div>Sacerdotisa Daiane Menezes &amp; Thiago Bonatto · temploara.com.br</div>
+  <div class="f-links">
+    <a href="/whatsapp/">WhatsApp Sacerdotisa Daiane (11) 93455-2885</a>
+    <a href="/whatsapp-thiago-live/">Thiago — live (11) 97089-4128</a>
+    <a href="/whatsapp-thiago-consulta/">Thiago — consulta (11) 98147-0708</a>
+  </div>
+  <div class="f-links">
+    <a href="https://instagram.com/sacerdotisa.daiane" target="_blank" rel="noopener">Instagram @sacerdotisa.daiane</a>
+    <a href="https://instagram.com/sacerdotisa.daiane.reserva" target="_blank" rel="noopener">Instagram reserva</a>
+    <a href="https://instagram.com/thiagobonatto_oraculista" target="_blank" rel="noopener">Instagram @thiagobonatto_oraculista</a>
+    <a href="https://www.tiktok.com/@sacerdotisa.daiane" target="_blank" rel="noopener">TikTok @sacerdotisa.daiane</a>
+    <a href="https://www.tiktok.com/@thiagobonatto_oficial" target="_blank" rel="noopener">TikTok @thiagobonatto_oficial</a>
+    <a href="https://www.youtube.com/@sacerdotisa.daiane" target="_blank" rel="noopener">YouTube @sacerdotisa.daiane</a>
+    <a href="https://youtube.com/@oraculo_divino" target="_blank" rel="noopener">YouTube @oraculo_divino</a>
+  </div>
+  <div class="f-cnpj">TEMPLO ARA LTDA · CNPJ 60.232.082/0001-21<br>Ara Associação Raiz Ancestral · CNPJ 64.850.277/0001-96</div>
+  <div class="f-cnpj">© Templo Ara — Raiz Ancestral · Gratidão pela visita. Muito axé!</div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fb13df81b6af47b59aa5467e2688ad1c"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
