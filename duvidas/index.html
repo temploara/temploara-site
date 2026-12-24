@@ -250,4 +250,108 @@ function posicionarLive(){var nav=document.querySelector('.site-nav');if(nav)b.s
 </footer>
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fb13df81b6af47b59aa5467e2688ad1c"}'></script><!-- End Cloudflare Web Analytics -->
+
+<!-- LIVE DA SACERDOTISA DAIANE — PRÉ-PROGRAMADA E INATIVA
+     Para ativar quando ela avisar: troque LIVE_DAIANE_ATIVA=false por true
+     nas 6 páginas (ou peça ao Muse) e publique. Para desligar, volte para false. -->
+<div id="live-daiane-banner" style="display:none;position:fixed;left:50%;transform:translateX(-50%);top:var(--live-daiane-banner-top,66px);bottom:auto;z-index:898;width:max-content;max-width:calc(100vw - 24px);padding:8px 14px;border-radius:999px;background:linear-gradient(100deg,#2a0a12,#160a10);border:1px solid #c9a35c88;box-shadow:0 10px 34px #00000088,0 0 34px #c9a35c33;align-items:center;gap:12px;justify-content:center;text-align:center">
+<span style="width:11px;height:11px;border-radius:50%;background:#ff3b30;box-shadow:0 0 12px #ff3b30;animation:pulsa-live 1.4s ease-in-out infinite;flex:none"></span>
+<span id="live-daiane-texto" style="color:#f3e9d2;font-weight:700">Sacerdotisa Daiane está em live agora</span>
+<a id="fura-fila-daiane-btn" href="/whatsapp/?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20furar%20a%20fila%20da%20live%20da%20Sacerdotisa%20Daiane." aria-haspopup="dialog" aria-controls="fura-fila-daiane-modal" style="background:linear-gradient(135deg,#e8c87a,#c9a35c);color:#2a0a12;font-weight:800;padding:7px 16px;border-radius:999px;text-decoration:none;white-space:nowrap">FURA FILA</a>
+</div>
+<style>#live-daiane-banner{box-sizing:border-box;transform-origin:center;animation:pulsa-botao-live 1.6s ease-in-out infinite;will-change:transform,box-shadow}#live-daiane-texto{font-size:15px;line-height:1.2}@media (max-width:640px){#live-daiane-banner{padding:7px 9px!important;gap:8px!important;max-width:calc(100vw - 16px)!important}#live-daiane-texto{font-size:13.5px;line-height:1.15}#live-daiane-banner a{padding:6px 11px!important;font-size:12.5px}}</style>
+<div id="fura-fila-daiane-modal" class="fura-modal" hidden>
+  <div class="fura-modal-fundo" data-fechar-fura-daiane></div>
+  <section class="fura-modal-caixa" role="dialog" aria-modal="true" aria-labelledby="fura-fila-daiane-titulo" aria-describedby="fura-fila-daiane-descricao">
+    <button type="button" class="fura-modal-fechar" data-fechar-fura-daiane aria-label="Fechar prévia do Fura Fila da Sacerdotisa Daiane">&times;</button>
+    <p class="fura-modal-selo">Live da Sacerdotisa Daiane</p>
+    <h2 id="fura-fila-daiane-titulo">Fura Fila — valores</h2>
+    <p id="fura-fila-daiane-descricao" class="fura-modal-intro">Confira os valores antes de chamar no WhatsApp. O atendimento é apenas online e, antes de pagar, confirme a disponibilidade na live.</p>
+    <ul class="fura-modal-valores">
+      <li><span>Pergunta — 3 cartas</span><strong>R$ 15</strong></li>
+      <li><span>Pergunta aprofundada — 6 cartas</span><strong>R$ 25</strong></li>
+      <li><span>Pergunta completa — 9 cartas</span><strong>R$ 35</strong></li>
+      <li><span>Templo de Afrodite</span><strong>R$ 60</strong></li>
+      <li><span>Andamento de magia</span><strong>R$ 50</strong></li>
+    </ul>
+    <div class="fura-modal-pagamento">
+      <p><span>Pix</span><strong>11 93455-2885</strong><small>Favorecido: TEMPLO ARA LTDA</small></p>
+      <button type="button" id="fura-fila-daiane-copiar-pix">Copiar chave Pix</button>
+    </div>
+    <a class="fura-modal-whatsapp" href="/whatsapp/?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20furar%20a%20fila%20da%20live%20da%20Sacerdotisa%20Daiane.">Chamar no WhatsApp da live</a>
+    <button type="button" class="fura-modal-voltar" data-fechar-fura-daiane>Voltar</button>
+  </section>
+</div>
+<script>
+(function(){
+  var LIVE_DAIANE_ATIVA=false; /* ATIVAR MANUALMENTE: trocar false por true */
+  var banner=document.getElementById('live-daiane-banner');
+  var abrir=document.getElementById('fura-fila-daiane-btn');
+  var modal=document.getElementById('fura-fila-daiane-modal');
+  if(!banner||!abrir||!modal)return;
+  function posicionarLiveDaiane(){
+    var nav=document.querySelector('.site-nav');
+    var topo=nav?nav.getBoundingClientRect().bottom+8:66;
+    var bannerThiago=document.getElementById('live-banner');
+    if(bannerThiago&&window.getComputedStyle(bannerThiago).display!=='none'){
+      topo+=bannerThiago.getBoundingClientRect().height+8;
+    }
+    banner.style.setProperty('--live-daiane-banner-top',topo+'px');
+  }
+  posicionarLiveDaiane();
+  window.addEventListener('resize',posicionarLiveDaiane);
+  window.addEventListener('orientationchange',posicionarLiveDaiane);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(posicionarLiveDaiane);
+  if(LIVE_DAIANE_ATIVA)banner.style.display='flex';
+
+  var fecharBtn=modal.querySelector('.fura-modal-fechar');
+  var copiarBtn=document.getElementById('fura-fila-daiane-copiar-pix');
+  var ultimoFoco=null;
+  function abrirModal(evento){
+    evento.preventDefault();
+    ultimoFoco=document.activeElement;
+    modal.hidden=false;
+    document.body.style.overflow='hidden';
+    if(fecharBtn)fecharBtn.focus();
+  }
+  function fecharModal(){
+    if(modal.hidden)return;
+    modal.hidden=true;
+    document.body.style.overflow='';
+    if(ultimoFoco&&ultimoFoco.focus)ultimoFoco.focus();
+  }
+  abrir.addEventListener('click',abrirModal);
+  modal.querySelectorAll('[data-fechar-fura-daiane]').forEach(function(el){el.addEventListener('click',fecharModal);});
+  document.addEventListener('keydown',function(evento){
+    if(evento.key==='Escape')fecharModal();
+  });
+  if(copiarBtn){
+    copiarBtn.addEventListener('click',function(){
+      var chave='11934552885';
+      function sucesso(){
+        copiarBtn.textContent='Chave Pix copiada';
+        window.setTimeout(function(){copiarBtn.textContent='Copiar chave Pix';},2400);
+      }
+      function alternativa(){
+        var campo=document.createElement('textarea');
+        campo.value=chave;
+        campo.setAttribute('readonly','');
+        campo.style.position='fixed';
+        campo.style.opacity='0';
+        document.body.appendChild(campo);
+        campo.select();
+        try{document.execCommand('copy');sucesso();}
+        catch(e){copiarBtn.textContent='Copie: 11 93455-2885';}
+        document.body.removeChild(campo);
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(chave).then(sucesso).catch(alternativa);
+      }else{
+        alternativa();
+      }
+    });
+  }
+})();
+</script>
+
 </body></html>
