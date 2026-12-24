@@ -49,14 +49,14 @@ label{cursor:pointer}
 
 <style id="menu-fixo-2026-12-24">
 .site-nav{position:sticky;top:0;z-index:900;background:rgba(32,4,10,.96);backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,163,92,.45)}
-.site-nav-inner{max-width:1280px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px}
+.site-nav-inner{max-width:1400px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px}
 .site-nav .marca{font-family:Georgia,serif;letter-spacing:.16em;color:#e8c87a;text-decoration:none;white-space:nowrap;font-size:.95rem}
-.site-nav nav{display:flex;flex:1;min-width:0;gap:4px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.site-nav nav{display:flex;flex:1;min-width:0;gap:2px;flex-wrap:wrap;justify-content:flex-end}
 .site-nav nav::-webkit-scrollbar{display:none}
-.site-nav nav a{color:#f7ecd4;text-decoration:none;white-space:nowrap;padding:8px 10px;border-radius:999px;font-size:.92rem}
+.site-nav nav a{color:#f7ecd4;text-decoration:none;white-space:nowrap;padding:8px 8px;border-radius:999px;font-size:.9rem}
 .site-nav nav a:hover{color:#e8c87a}
 .site-nav nav a[aria-current="page"]{background:rgba(201,163,92,.18);color:#f3dfae;border:1px solid rgba(201,163,92,.55);padding:7px 9px}
-@media(max-width:720px){.site-nav-inner{flex-direction:column;align-items:flex-start;gap:4px;padding:10px 12px}.site-nav nav{width:100%;flex-wrap:wrap;overflow:visible}.site-nav nav a{padding:6px 9px;font-size:.9rem}}
+@media(max-width:1100px){.site-nav-inner{flex-direction:column;align-items:flex-start;gap:4px;padding:10px 12px}.site-nav nav{width:100%;flex-wrap:wrap;overflow:visible;justify-content:flex-start}.site-nav nav a{padding:6px 9px;font-size:.9rem}}
 .site-footer{margin-top:56px;border-top:1px solid rgba(201,163,92,.4);background:rgba(20,2,7,.55);color:#e9d7b4;text-align:center;padding:34px 20px 42px;font-size:.95rem;line-height:1.7}
 .site-footer .f-marca{font-family:Georgia,serif;letter-spacing:.16em;color:#e8c87a;font-size:1.05rem}
 .site-footer a{color:#f3dfae;text-decoration:none}
@@ -72,7 +72,24 @@ label{cursor:pointer}
 .card-body .quero-btn{margin-top:auto;align-self:flex-start}
 </style>
 </head><body>
-<header class="site-nav"><div class="site-nav-inner"><a class="marca" href="/">TEMPLO ARA</a><nav aria-label="Menu principal"><a href="/">Início</a><a href="/#quem-somos">Quem somos</a><a href="/atendimentos/">Atendimentos</a><a href="/magias-coletivas/" aria-current="page">Magias Coletivas</a><a href="/magias-individuais/">Magias Individuais</a><a href="/duvidas/">Dúvidas</a><a href="/#associacao-raiz-ancestral">Associação Raiz Ancestral</a><a href="/criacao/">Guia gratuito</a></nav></div></header><div class="wrap">
+<header class="site-nav"><div class="site-nav-inner"><a class="marca" href="/">TEMPLO ARA</a><nav aria-label="Menu principal"><a href="/">Início</a><a href="/#quem-somos">Quem somos</a><a href="/#nossa-historia">Nossa história</a><a href="/atendimentos/">Atendimentos</a><a href="/magias-coletivas/" aria-current="page">Magias Coletivas</a><a href="/magias-individuais/">Magias Individuais</a><a href="/duvidas/">Dúvidas</a><a href="/#associacao-raiz-ancestral">Associação Raiz Ancestral</a><a href="/criacao/">Guia gratuito</a></nav></div></header>
+<div id="live-banner" style="display:none;position:fixed;left:50%;transform:translateX(-50%);top:12px;z-index:9999;width:max-content;max-width:calc(100vw - 24px);padding:12px 18px;border-radius:999px;background:linear-gradient(100deg,#2a0a12,#160a10);border:1px solid #c9a35c88;box-shadow:0 10px 34px #00000088,0 0 34px #c9a35c33;align-items:center;gap:12px;justify-content:center;text-align:center">
+<span style="width:11px;height:11px;border-radius:50%;background:#ff3b30;box-shadow:0 0 12px #ff3b30;animation:pulsa-live 1.4s ease-in-out infinite;flex:none"></span>
+<span id="live-texto" style="color:#f3e9d2;font-weight:700"></span>
+<a href="/whatsapp-thiago-live/?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20furar%20a%20fila%20da%20live%20do%20Thiago%20no%20TikTok." style="background:linear-gradient(135deg,#e8c87a,#c9a35c);color:#2a0a12;font-weight:800;padding:7px 16px;border-radius:999px;text-decoration:none;white-space:nowrap">FURA FILA</a>
+</div>
+<style>@keyframes pulsa-live{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.55}}</style>
+<script>
+(function(){var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+var h=agora.getHours()+agora.getMinutes()/60;
+var dia=agora.getDay();var feriadoNatal=(agora.getFullYear()===2026&&agora.getMonth()===11&&(agora.getDate()===24||agora.getDate()===25));
+var forcaManualLive=(agora.getFullYear()===2026&&agora.getMonth()===11&&agora.getDate()===24&&h<15);
+var emLive=forcaManualLive||(!feriadoNatal&&dia>=1&&dia<=5&&((h>=12&&h<13+20/60)||(h>=18&&h<19+20/60)))||location.search.indexOf('live=1')>=0;
+var b=document.getElementById('live-banner'),t=document.getElementById('live-texto');
+t.textContent='Thiago está em live agora no TikTok';
+if(emLive)b.style.display='flex';})();
+</script>
+<div class="wrap">
 <h1>Magias Coletivas — Últimas do ano</h1>
 <p class="sub">Trabalhos coletivos com pedido individual, conduzidos pela Sacerdotisa Daiane. <span class="gold">Cada magia é entregue a uma entidade específica, de acordo com a energia do trabalho</span> — entre elas Maria Padilha das Sete Encruzilhadas, Pombagira Menina do Cabaré, Tata Mulambo, Maria Farrapo, Sete Saias, Rosa Caveira, Exu 7 da Lira, Exu Morcego, Exu Quebra Osso, Exu das Sete Catacumbas e Exu Mirim, além das divindades que respondem de acordo com a energia de cada magia.</p>
 <span class="badge">Live 27/12</span><span class="badge">Entregas 28/12</span><span class="badge">Pedido individual</span>
