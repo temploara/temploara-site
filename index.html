@@ -32,6 +32,14 @@ h2{font-family:Georgia,serif;font-weight:normal;color:#e8c87a;margin:48px 0 8px;
 .guia h2{text-align:left;margin-top:0}
 @media(max-width:640px){.guia{grid-template-columns:1fr;text-align:center}.guia img{max-width:220px;margin:0 auto}.guia h2{text-align:center}}
 
+/* presente gratuito estratégico 2026-12-24: faixa fina logo abaixo do menu, visível na chegada */
+.presente-strip{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 22px;padding:13px 18px;background:linear-gradient(100deg,rgba(122,18,32,.55),rgba(74,16,28,.35));border-bottom:1px solid rgba(201,163,92,.45);text-align:center}
+.presente-strip p{margin:0;font-family:Georgia,serif;font-style:italic;font-size:1.02rem;color:#f3dfae;letter-spacing:.02em}
+.presente-strip p strong{font-style:normal;font-weight:600;color:#e8c87a}
+.presente-strip .btn{padding:10px 24px;font-size:.95rem;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.presente-strip .btn:hover{filter:brightness(1.06)}
+@media(max-width:640px){.presente-strip{flex-direction:column;gap:9px;padding:14px 16px}.presente-strip p{font-size:.98rem}}
+
 /* hero antigo restaurado 2026-12-24: foto do casal de lado, informações do outro */
 .hero{position:relative;overflow:hidden;border-bottom:1px solid rgba(201,163,92,.25)}
 .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 68%;opacity:.32}
@@ -96,6 +104,10 @@ section[id]{scroll-margin-top:96px}
 
 </head><body>
 <header class="site-nav"><div class="site-nav-inner"><a class="marca" href="/">TEMPLO ARA</a><nav aria-label="Menu principal"><a href="/" aria-current="page">Início</a><a href="/#quem-somos">Quem somos</a><a href="/#nossa-historia">Nossa história</a><a href="/atendimentos/">Atendimentos</a><a href="/magias-coletivas/">Magias Coletivas</a><a href="/magias-individuais/">Magias Individuais</a><a href="/duvidas/">Dúvidas</a><a href="/#associacao-raiz-ancestral">Associação Raiz Ancestral</a><a href="/criacao/">Guia gratuito</a></nav></div></header>
+<section class="presente-strip" aria-label="Presente gratuito">
+ <p><strong>O Axé da Criação — 2027</strong> · um presente gratuito da Sacerdotisa Daiane para você</p>
+ <a class="btn btn-ouro" href="/download/">Baixe seu presente gratuito</a>
+</section>
 <div id="live-banner" style="display:none;position:fixed;left:50%;transform:translateX(-50%);top:var(--live-banner-top,66px);bottom:auto;z-index:899;width:max-content;max-width:calc(100vw - 24px);padding:8px 14px;border-radius:999px;background:linear-gradient(100deg,#2a0a12,#160a10);border:1px solid #c9a35c88;box-shadow:0 10px 34px #00000088,0 0 34px #c9a35c33;align-items:center;gap:12px;justify-content:center;text-align:center">
 <span style="width:11px;height:11px;border-radius:50%;background:#ff3b30;box-shadow:0 0 12px #ff3b30;animation:pulsa-live 1.4s ease-in-out infinite;flex:none"></span>
 <span id="live-texto" style="color:#f3e9d2;font-weight:700"></span>
