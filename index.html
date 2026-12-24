@@ -677,9 +677,11 @@
 <script>
 (function(){var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
 var h=agora.getHours()+agora.getMinutes()/60;
-var emLive=(h>=12&&h<13+20/60)||(h>=18&&h<19+20/60)||location.search.indexOf('live=1')>=0;
+var emLive=true; /* live manual da Sacerdotisa Daiane ativada 23/12 noite */
 var b=document.getElementById('live-banner'),t=document.getElementById('live-texto');
-if(emLive){t.textContent='Estamos em live agora no TikTok';b.style.display='flex';}})();
+t.textContent=emLive?'Estamos em live agora no TikTok':'Lives no TikTok todos os dias · 12h e 18h';
+b.style.display='flex';
+if(!emLive){var d=b.querySelector('span');d.style.background='#c9a35c';d.style.boxShadow='0 0 12px #c9a35c';d.style.animation='none';}})();
 </script>
 
     </section>
