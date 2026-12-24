@@ -8,9 +8,6 @@
 .wrap{max-width:980px;margin:0 auto;padding:28px 20px 10px}
 h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(2.2rem,6vw,3.6rem);letter-spacing:.08em;margin:26px 0 0;color:#f3dfae;text-align:center}
 h2{font-family:Georgia,serif;font-weight:normal;color:#e8c87a;margin:48px 0 8px;font-size:1.7rem;text-align:center}
-.raiz{font-family:Georgia,serif;letter-spacing:.34em;text-transform:uppercase;color:#e8c87a;text-align:center;margin:6px 0 18px}
-.hero-foto{width:100%;max-height:520px;object-fit:cover;border-radius:22px;border:1px solid rgba(201,163,92,.55);box-shadow:0 18px 44px rgba(0,0,0,.45)}
-.frase{text-align:center;font-size:1.12rem;color:#ecd9b8;max-width:720px;margin:22px auto 6px}
 .botoes{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:24px 0 8px}
 .btn{display:inline-block;padding:14px 30px;border-radius:999px;text-decoration:none;font-weight:700;border:1px solid #e8c87a}
 .btn-ouro{background:linear-gradient(135deg,#e8c87a,#c9a35c);color:#3d0a12}
@@ -22,6 +19,8 @@ h2{font-family:Georgia,serif;font-weight:normal;color:#e8c87a;margin:48px 0 8px;
 .pessoa .corpo{padding:20px;display:flex;flex-direction:column;flex:1}
 .pessoa h3{font-family:Georgia,serif;color:#7a1220;margin:0 0 8px;font-size:1.3rem}
 .pessoa p{margin:0 0 14px;font-size:.97rem}
+.quem-sub{text-align:center;color:#ecd9b8;max-width:720px;margin:0 auto}
+.pessoa .papel{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#a97c2f;font-weight:700;margin:0 0 6px}
 .pessoa a{margin-top:auto;align-self:flex-start;color:#7a1220;font-weight:700;text-decoration:none;border:1px solid #a97c2f;border-radius:999px;padding:10px 20px;background:rgba(201,163,92,.14)}
 .banner{background:linear-gradient(175deg,#4a101c,#360a12);border:1px solid rgba(201,163,92,.55);border-radius:22px;padding:30px 26px;margin-top:18px;text-align:center}
 .banner h2{margin-top:0}
@@ -30,6 +29,33 @@ h2{font-family:Georgia,serif;font-weight:normal;color:#e8c87a;margin:48px 0 8px;
 .guia img{width:100%;border-radius:14px;border:1px solid rgba(201,163,92,.55)}
 .guia h2{text-align:left;margin-top:0}
 @media(max-width:640px){.guia{grid-template-columns:1fr;text-align:center}.guia img{max-width:220px;margin:0 auto}.guia h2{text-align:center}}
+
+/* hero antigo restaurado 2026-12-24: foto do casal de lado, informações do outro */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid rgba(201,163,92,.25)}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 68%;opacity:.32}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(32,4,10,.62),rgba(42,6,13,.78) 55%,#20040a 100%)}
+.hero-in{position:relative;z-index:1;display:grid;gap:40px;padding:64px 20px 76px;text-align:center;justify-items:center;max-width:1120px;margin:0 auto}
+.portrait{width:min(440px,96vw);aspect-ratio:4/3;object-fit:cover;object-position:center 18%;
+ -webkit-mask-image:linear-gradient(to right,transparent,#000 15%,#000 85%,transparent),linear-gradient(to bottom,transparent,#000 9%,#000 70%,transparent 100%);
+ -webkit-mask-composite:source-in;
+ mask-image:linear-gradient(to right,transparent,#000 15%,#000 85%,transparent),linear-gradient(to bottom,transparent,#000 9%,#000 70%,transparent 100%);
+ mask-composite:intersect}
+.hero h1{font-family:Georgia,serif;font-size:clamp(2.35rem,8vw,4.1rem);font-weight:400;line-height:1.08;letter-spacing:.15em;text-transform:uppercase;margin:0;color:#f7ecd4;text-align:inherit}
+.hero-subtitle{margin:14px 0 0;font-family:Georgia,serif;font-size:clamp(1.55rem,4.6vw,2.15rem);font-style:italic;font-weight:500;line-height:1.2;letter-spacing:.14em;color:#e8c87a}
+.hero-name{margin:26px 0 0;font-size:clamp(.82rem,3vw,.95rem);font-weight:500;letter-spacing:.3em;text-transform:uppercase;line-height:1.9;color:#f7ecd4}
+.hero-phrase{margin:16px auto 0;max-width:48ch;font-size:1.02rem;font-weight:300;line-height:1.75;color:#ecd9b8}
+.hero-phrase em{font-family:Georgia,serif;font-style:italic;font-weight:600;font-size:1.14em;color:#e8c87a}
+.hero-rule{display:flex;align-items:center;gap:16px;width:min(300px,76%);margin:28px auto 0}
+.hero-rule::before,.hero-rule::after{content:"";flex:1;height:1px;background:linear-gradient(to right,transparent,rgba(201,163,92,.7),transparent)}
+.hero-rule span{color:#c9a35c;font-size:.62rem}
+.hero .botoes{justify-content:center;margin-top:36px}
+@media(min-width:760px){
+ .hero-in{grid-template-columns:440px 1fr;gap:52px;text-align:left;justify-items:start;padding:84px 24px 96px}
+ .portrait{width:440px}
+ .hero-rule{margin-left:0;margin-right:0}
+ .hero-phrase{margin-left:0;margin-right:0}
+ .hero .botoes{justify-content:flex-start}
+}
 .historia p{color:#ecd9b8;max-width:760px;margin:10px auto;text-align:center}
 </style>
 
@@ -67,34 +93,44 @@ var b=document.getElementById('live-banner'),t=document.getElementById('live-tex
 t.textContent='Estamos em live agora no TikTok';
 if(emLive)b.style.display='flex';})();
 </script>
-<main class="wrap">
-  <h1>TEMPLO ARA</h1>
-  <p class="raiz">Raiz Ancestral</p>
-  <img class="hero-foto" src="/assets/casal.jpg" alt="Sacerdotisa Daiane Menezes e Thiago Bonatto — Templo Ara">
-  <p class="frase">Sacerdotisa Daiane Menezes &amp; Thiago Bonatto. Orientação espiritual, consultas oraculares e trabalhos espirituais conduzidos com seriedade, respeito e fundamento.</p>
-  <div class="botoes">
-    <a class="btn btn-ouro" href="/atendimentos/">Ver atendimentos</a>
-    <a class="btn btn-linha" href="/magias-coletivas/">Magias coletivas</a>
+<header class="hero">
+  <img class="hero-bg" src="/assets/casal-vermelho.jpg" alt="" aria-hidden="true">
+  <div class="hero-in">
+    <img class="portrait" src="/assets/casal-vermelho.jpg" alt="Sacerdotisa Daiane Menezes, de veste vermelha, ao lado de Thiago Bonatto, de camisa branca e guias vermelha e preta, diante de vela vermelha acesa">
+    <div>
+      <h1>Templo Ara</h1>
+      <p class="hero-subtitle">Raiz Ancestral</p>
+      <div class="hero-rule" aria-hidden="true"><span>✦</span></div>
+      <p class="hero-name">Sacerdotisa Daiane Menezes &amp; Thiago Bonatto</p>
+      <p class="hero-phrase">Orientação espiritual, consultas oraculares e trabalhos espirituais conduzidos com <em>seriedade, respeito e fundamento.</em></p>
+      <div class="botoes">
+        <a class="btn btn-ouro" href="/atendimentos/">Ver atendimentos</a>
+        <a class="btn btn-linha" href="/magias-coletivas/">Magias coletivas</a>
+      </div>
+    </div>
   </div>
+</header>
+<main class="wrap">
 
   <h2>Quem conduz</h2>
+  <p class="quem-sub">À frente do Templo Ara estão a Sacerdotisa Daiane e Thiago Bonatto, os responsáveis pela casa. Silvana Menezes faz parte da nossa equipe.</p>
   <div class="grid3">
     <article class="pessoa">
       <img src="/assets/daiane.jpg" alt="Sacerdotisa Daiane Menezes — Templo Ara" loading="lazy">
-      <div class="corpo"><h3>Daiane Menezes Bonatto</h3>
+      <div class="corpo"><p class="papel">À frente do Templo Ara</p><h3>Daiane Menezes Bonatto</h3>
       <p>Sacerdotisa na linha de Umbanda, exerce trabalhos também na linha de Quimbanda. Mãe de santo, médium de incorporação e sensitiva, magista, reikiana e oraculista — Baralho Cigano, Mesa Real, Baralho de Maria Padilha, Tarô e Búzios de Exu.</p>
       <a href="/atendimentos/#daiane">Ver atendimentos</a></div>
     </article>
     <article class="pessoa">
       <img src="/assets/thiago.jpg" alt="Thiago Bonatto, oraculista — Templo Ara" loading="lazy">
-      <div class="corpo"><h3>Thiago Bonatto</h3>
+      <div class="corpo"><p class="papel">À frente do Templo Ara</p><h3>Thiago Bonatto</h3>
       <p>Oraculista, médium de incorporação e sensitivo, sacerdote em preparação. Atendimentos com Baralho Cigano e lives no TikTok de segunda a sexta, às 12h e às 18h. Neto de mãe de santo de Umbanda.</p>
       <a href="/atendimentos/#thiago">Ver atendimentos</a></div>
     </article>
     <article class="pessoa">
-      <img src="/assets/silvana.jpg" alt="Silvana Menezes, terapeuta — Templo Ara" loading="lazy">
-      <div class="corpo"><h3>Silvana Menezes</h3>
-      <p>Terapeuta com formação em terapias integrativas — Barras de Access, Reiki e ThetaHealing. Mãe da Sacerdotisa Daiane e futura oraculista da casa.</p>
+      <img style="object-position:center 30%" src="/assets/silvana.jpg" alt="Silvana Menezes, terapeuta — Templo Ara" loading="lazy">
+      <div class="corpo"><p class="papel">Equipe do Templo Ara</p><h3>Silvana Menezes</h3>
+      <p>Parte da equipe do Templo Ara. Terapeuta com formação em terapias integrativas — Barras de Access, Reiki e ThetaHealing. Mãe da Sacerdotisa Daiane e futura oraculista da casa.</p>
       <a href="/atendimentos/#silvana">Ver terapias</a></div>
     </article>
   </div>
@@ -116,7 +152,8 @@ if(emLive)b.style.display='flex';})();
 
   <section class="historia" aria-label="Nossa história">
     <h2>Nossa história</h2>
-    <p>A espiritualidade, na nossa casa, vem de família: o bisavô da Sacerdotisa Daiane, <b>Senhor João Braz</b>, foi curandeiro, benzedeiro e rezador muito conhecido no interior de Minas; seu avô, <b>Senhor Geraldo de Menezes</b>, recebia revelações diretas da espiritualidade. Thiago é neto de mãe de santo de Umbanda. É daí que vem o nome Templo Ara — Raiz Ancestral.</p>
+    <p>A espiritualidade, na nossa casa, vem de família: o bisavô da Sacerdotisa Daiane, <b>Senhor João Braz</b>, foi curandeiro, benzedeiro e rezador muito conhecido no interior de Minas; seu avô, <b>Senhor Geraldo de Menezes</b>, recebia revelações diretas da espiritualidade. Thiago é neto de mãe de santo de Umbanda.</p>
+    <p>Trazemos aprendizados e ensinamentos da nossa ancestralidade sanguínea e também espiritual — fundamentos próprios, desenvolvidos e passados pela nossa ancestralidade e pela nossa espiritualidade. Em latim, <b>Ara</b> significa altar, local de oferendas sagradas. Desse nome criamos também a <b>Ara Associação Raiz Ancestral</b> e toda essa essência da raiz ancestral.</p>
   </section>
 </main>
 
