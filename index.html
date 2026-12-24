@@ -14,6 +14,8 @@ h2{font-family:Georgia,serif;font-weight:normal;color:#e8c87a;margin:48px 0 8px;
 .btn-linha{color:#f3dfae;background:transparent}
 .btn-linha:hover{background:rgba(201,163,92,.14)}
 .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:18px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:18px}
+.equipe-grid{display:grid;grid-template-columns:minmax(250px,460px);justify-content:center;gap:18px;margin-top:18px}
 .pessoa{background:linear-gradient(160deg,#f9efdb,#f1dfba);border:1px solid #c9a35c;border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.4);color:#5a2a30;display:flex;flex-direction:column}
 .pessoa img{width:100%;height:250px;object-fit:cover;object-position:top}
 .pessoa .corpo{padding:20px;display:flex;flex-direction:column;flex:1}
@@ -94,88 +96,97 @@ t.textContent='Estamos em live agora no TikTok';
 if(emLive)b.style.display='flex';})();
 </script>
 <header class="hero">
-  <img class="hero-bg" src="/assets/casal-vermelho.jpg" alt="" aria-hidden="true">
-  <div class="hero-in">
-    <img class="portrait" src="/assets/casal-vermelho.jpg" alt="Sacerdotisa Daiane Menezes, de veste vermelha, ao lado de Thiago Bonatto, de camisa branca e guias vermelha e preta, diante de vela vermelha acesa">
-    <div>
-      <h1>Templo Ara</h1>
-      <p class="hero-subtitle">Raiz Ancestral</p>
-      <div class="hero-rule" aria-hidden="true"><span>✦</span></div>
-      <p class="hero-name">Sacerdotisa Daiane Menezes &amp; Thiago Bonatto</p>
-      <p class="hero-phrase">Orientação espiritual, consultas oraculares e trabalhos espirituais conduzidos com <em>seriedade, respeito e fundamento.</em></p>
-      <div class="botoes">
-        <a class="btn btn-ouro" href="/atendimentos/">Ver atendimentos</a>
-        <a class="btn btn-linha" href="/magias-coletivas/">Magias coletivas</a>
-      </div>
-    </div>
-  </div>
+ <img class="hero-bg" src="/assets/casal-vermelho.jpg" alt="" aria-hidden="true">
+ <div class="hero-in">
+ <img class="portrait" src="/assets/casal-vermelho.jpg" alt="Sacerdotisa Daiane Menezes, de veste vermelha, ao lado de Thiago Bonatto, de camisa branca e guias vermelha e preta, diante de vela vermelha acesa">
+ <div>
+ <h1>Templo Ara</h1>
+ <p class="hero-subtitle">Raiz Ancestral</p>
+ <div class="hero-rule" aria-hidden="true"><span>✦</span></div>
+ <p class="hero-name">Sacerdotisa Daiane Menezes &amp; Thiago Bonatto</p>
+ <p class="hero-phrase">Orientação espiritual, consultas oraculares e trabalhos espirituais conduzidos com <em>seriedade, respeito e fundamento.</em></p>
+ <div class="botoes">
+ <a class="btn btn-ouro" href="/atendimentos/">Ver atendimentos</a>
+ <a class="btn btn-linha" href="/magias-coletivas/">Magias coletivas</a>
+ </div>
+ </div>
+ </div>
 </header>
 <main class="wrap">
 
-  <h2>Quem conduz</h2>
-  <p class="quem-sub">À frente do Templo Ara estão a Sacerdotisa Daiane e Thiago Bonatto, os responsáveis pela casa. Silvana Menezes faz parte da nossa equipe.</p>
-  <div class="grid3">
-    <article class="pessoa">
-      <img src="/assets/daiane.jpg" alt="Sacerdotisa Daiane Menezes — Templo Ara" loading="lazy">
-      <div class="corpo"><p class="papel">À frente do Templo Ara</p><h3>Daiane Menezes Bonatto</h3>
-      <p>Sacerdotisa na linha de Umbanda, exerce trabalhos também na linha de Quimbanda. Mãe de santo, médium de incorporação e sensitiva, magista, reikiana e oraculista — Baralho Cigano, Mesa Real, Baralho de Maria Padilha, Tarô e Búzios de Exu.</p>
-      <a href="/atendimentos/#daiane">Ver atendimentos</a></div>
-    </article>
-    <article class="pessoa">
-      <img src="/assets/thiago.jpg" alt="Thiago Bonatto, oraculista — Templo Ara" loading="lazy">
-      <div class="corpo"><p class="papel">À frente do Templo Ara</p><h3>Thiago Bonatto</h3>
-      <p>Oraculista, médium de incorporação e sensitivo, sacerdote em preparação. Atendimentos com Baralho Cigano e lives no TikTok de segunda a sexta, às 12h e às 18h. Neto de mãe de santo de Umbanda.</p>
-      <a href="/atendimentos/#thiago">Ver atendimentos</a></div>
-    </article>
-    <article class="pessoa">
-      <img style="object-position:center 30%" src="/assets/silvana.jpg" alt="Silvana Menezes, terapeuta — Templo Ara" loading="lazy">
-      <div class="corpo"><p class="papel">Equipe do Templo Ara</p><h3>Silvana Menezes</h3>
-      <p>Parte da equipe do Templo Ara. Terapeuta com formação em terapias integrativas — Barras de Access, Reiki e ThetaHealing. Mãe da Sacerdotisa Daiane e futura oraculista da casa.</p>
-      <a href="/atendimentos/#silvana">Ver terapias</a></div>
-    </article>
-  </div>
+ <section aria-label="À frente do Templo Ara">
+ <h2>À frente do Templo Ara</h2>
+ <p class="quem-sub">À frente do Templo Ara estão a Sacerdotisa Daiane e Thiago Bonatto, os responsáveis pela casa.</p>
+ <div class="grid2">
+ <article class="pessoa">
+ <img src="/assets/daiane.jpg" alt="Sacerdotisa Daiane Menezes — Templo Ara" loading="lazy">
+ <div class="corpo"><p class="papel">À frente do Templo Ara</p><h3>Daiane Menezes Bonatto</h3>
+ <p>Sacerdotisa na linha de Umbanda, exerce trabalhos também na linha de Quimbanda. Mãe de santo, médium de incorporação e sensitiva, magista, reikiana e oraculista — Baralho Cigano, Mesa Real, Baralho de Maria Padilha, Tarô e Búzios de Exu.</p>
+ <a href="/atendimentos/#daiane">Ver atendimentos</a></div>
+ </article>
+ <article class="pessoa">
+ <img src="/assets/thiago.jpg" alt="Thiago Bonatto, oraculista — Templo Ara" loading="lazy">
+ <div class="corpo"><p class="papel">À frente do Templo Ara</p><h3>Thiago Bonatto</h3>
+ <p>Oraculista, médium de incorporação e sensitivo, sacerdote em preparação. Atendimentos com Baralho Cigano e lives no TikTok de segunda a sexta, às 12h e às 18h. Neto de mãe de santo de Umbanda.</p>
+ <a href="/atendimentos/#thiago">Ver atendimentos</a></div>
+ </article>
+ </div>
+ </section>
 
-  <section class="banner" aria-label="Magias coletivas">
-    <h2>Magias Coletivas — últimas do ano</h2>
-    <p>Live 27/12 · Entregas 28/12. Trabalhos coletivos com pedido individual, conduzidos pela Sacerdotisa Daiane.</p>
-    <div class="botoes"><a class="btn btn-ouro" href="/magias-coletivas/">Ver as magias e combos</a></div>
-  </section>
+ <section aria-label="Nossa equipe">
+ <h2>Nossa equipe</h2>
+ <p class="quem-sub">Silvana Menezes faz parte da nossa equipe.</p>
+ <div class="equipe-grid">
+ <article class="pessoa">
+ <img style="object-position:center 30%" src="/assets/silvana.jpg" alt="Silvana Menezes, terapeuta — Templo Ara" loading="lazy">
+ <div class="corpo"><p class="papel">Equipe do Templo Ara</p><h3>Silvana Menezes</h3>
+ <p>Parte da equipe do Templo Ara. Terapeuta com formação em terapias integrativas — Barras de Access, Reiki e ThetaHealing. Mãe da Sacerdotisa Daiane e futura oraculista da casa.</p>
+ <a href="/atendimentos/#silvana">Ver terapias</a></div>
+ </article>
+ </div>
+ </section>
 
-  <section class="banner guia" aria-label="Guia gratuito">
-    <img src="/criacao/capa.jpg" alt="Capa do guia O Axé da Criação — 2027" loading="lazy">
-    <div>
-      <h2>O Axé da Criação — 2027</h2>
-      <p>Um presente gratuito para você se preparar para 2027 sob a regência de Oxalá e Iemanjá — e começar o novo ciclo com a cabeça limpa e a casa em ordem.</p>
-      <div class="botoes" style="justify-content:flex-start"><a class="btn btn-ouro" href="/download/">Baixar meu guia gratuito</a></div>
-    </div>
-  </section>
+ <section class="banner" aria-label="Magias coletivas">
+ <h2>Magias Coletivas — últimas do ano</h2>
+ <p>Live 27/12 · Entregas 28/12. Trabalhos coletivos com pedido individual, conduzidos pela Sacerdotisa Daiane.</p>
+ <div class="botoes"><a class="btn btn-ouro" href="/magias-coletivas/">Ver as magias e combos</a></div>
+ </section>
 
-  <section class="historia" aria-label="Nossa história">
-    <h2>Nossa história</h2>
-    <p>A espiritualidade, na nossa casa, vem de família: o bisavô da Sacerdotisa Daiane, <b>Senhor João Braz</b>, foi curandeiro, benzedeiro e rezador muito conhecido no interior de Minas; seu avô, <b>Senhor Geraldo de Menezes</b>, recebia revelações diretas da espiritualidade. Thiago é neto de mãe de santo de Umbanda.</p>
-    <p>Trazemos aprendizados e ensinamentos da nossa ancestralidade sanguínea e também espiritual — fundamentos próprios, desenvolvidos e passados pela nossa ancestralidade e pela nossa espiritualidade. Em latim, <b>Ara</b> significa altar, local de oferendas sagradas. Desse nome criamos também a <b>Ara Associação Raiz Ancestral</b> e toda essa essência da raiz ancestral.</p>
-  </section>
+ <section class="banner guia" aria-label="Guia gratuito">
+ <img src="/criacao/capa.jpg" alt="Capa do guia O Axé da Criação — 2027" loading="lazy">
+ <div>
+ <h2>O Axé da Criação — 2027</h2>
+ <p>Um presente gratuito para você se preparar para 2027 sob a regência de Oxalá e Iemanjá — e começar o novo ciclo com a cabeça limpa e a casa em ordem.</p>
+ <div class="botoes" style="justify-content:flex-start"><a class="btn btn-ouro" href="/download/">Baixar meu guia gratuito</a></div>
+ </div>
+ </section>
+
+ <section class="historia" aria-label="Nossa história">
+ <h2>Nossa história</h2>
+ <p>A espiritualidade, na nossa casa, vem de família: o bisavô da Sacerdotisa Daiane, <b>Senhor João Braz</b>, foi curandeiro, benzedeiro e rezador muito conhecido no interior de Minas; seu avô, <b>Senhor Geraldo de Menezes</b>, recebia revelações diretas da espiritualidade. Thiago é neto de mãe de santo de Umbanda.</p>
+ <p>Trazemos aprendizados e ensinamentos da nossa ancestralidade sanguínea e também espiritual — fundamentos próprios, desenvolvidos e passados pela nossa ancestralidade e pela nossa espiritualidade. Em latim, <b>Ara</b> significa altar, local de oferendas sagradas. Desse nome criamos também a <b>Ara Associação Raiz Ancestral</b> e toda essa essência da raiz ancestral.</p>
+ </section>
 </main>
 
 <footer class="site-footer">
-  <div class="f-marca">TEMPLO ARA — Raiz Ancestral</div>
-  <div>Sacerdotisa Daiane Menezes &amp; Thiago Bonatto · temploara.com.br</div>
-  <div class="f-links">
-    <a href="/whatsapp/">WhatsApp Sacerdotisa Daiane (11) 93455-2885</a>
-    <a href="/whatsapp-thiago-live/">Thiago — live (11) 97089-4128</a>
-    <a href="/whatsapp-thiago-consulta/">Thiago — consulta (11) 98147-0708</a>
-  </div>
-  <div class="f-links">
-    <a href="https://instagram.com/sacerdotisa.daiane" target="_blank" rel="noopener">Instagram @sacerdotisa.daiane</a>
-    <a href="https://instagram.com/sacerdotisa.daiane.reserva" target="_blank" rel="noopener">Instagram reserva</a>
-    <a href="https://instagram.com/thiagobonatto_oraculista" target="_blank" rel="noopener">Instagram @thiagobonatto_oraculista</a>
-    <a href="https://www.tiktok.com/@sacerdotisa.daiane" target="_blank" rel="noopener">TikTok @sacerdotisa.daiane</a>
-    <a href="https://www.tiktok.com/@thiagobonatto_oficial" target="_blank" rel="noopener">TikTok @thiagobonatto_oficial</a>
-    <a href="https://www.youtube.com/@sacerdotisa.daiane" target="_blank" rel="noopener">YouTube @sacerdotisa.daiane</a>
-    <a href="https://youtube.com/@oraculo_divino" target="_blank" rel="noopener">YouTube @oraculo_divino</a>
-  </div>
-  <div class="f-cnpj">TEMPLO ARA LTDA · CNPJ 60.232.082/0001-21<br>Ara Associação Raiz Ancestral · CNPJ 64.850.277/0001-96</div>
-  <div class="f-cnpj">© Templo Ara — Raiz Ancestral · Gratidão pela visita. Muito axé!</div>
+ <div class="f-marca">TEMPLO ARA — Raiz Ancestral</div>
+ <div>Sacerdotisa Daiane Menezes &amp; Thiago Bonatto · temploara.com.br</div>
+ <div class="f-links">
+ <a href="/whatsapp/">WhatsApp Sacerdotisa Daiane (11) 93455-2885</a>
+ <a href="/whatsapp-thiago-live/">Thiago — live (11) 97089-4128</a>
+ <a href="/whatsapp-thiago-consulta/">Thiago — consulta (11) 98147-0708</a>
+ </div>
+ <div class="f-links">
+ <a href="https://instagram.com/sacerdotisa.daiane" target="_blank" rel="noopener">Instagram @sacerdotisa.daiane</a>
+ <a href="https://instagram.com/sacerdotisa.daiane.reserva" target="_blank" rel="noopener">Instagram reserva</a>
+ <a href="https://instagram.com/thiagobonatto_oraculista" target="_blank" rel="noopener">Instagram @thiagobonatto_oraculista</a>
+ <a href="https://www.tiktok.com/@sacerdotisa.daiane" target="_blank" rel="noopener">TikTok @sacerdotisa.daiane</a>
+ <a href="https://www.tiktok.com/@thiagobonatto_oficial" target="_blank" rel="noopener">TikTok @thiagobonatto_oficial</a>
+ <a href="https://www.youtube.com/@sacerdotisa.daiane" target="_blank" rel="noopener">YouTube @sacerdotisa.daiane</a>
+ <a href="https://youtube.com/@oraculo_divino" target="_blank" rel="noopener">YouTube @oraculo_divino</a>
+ </div>
+ <div class="f-cnpj">TEMPLO ARA LTDA · CNPJ 60.232.082/0001-21<br>Ara Associação Raiz Ancestral · CNPJ 64.850.277/0001-96</div>
+ <div class="f-cnpj">© Templo Ara — Raiz Ancestral · Gratidão pela visita. Muito axé!</div>
 </footer>
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fb13df81b6af47b59aa5467e2688ad1c"}'></script><!-- End Cloudflare Web Analytics -->
