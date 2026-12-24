@@ -59,6 +59,16 @@ h2{font-family:Georgia,serif;font-weight:normal;color:#e8c87a;margin:48px 0 8px;
  .hero .botoes{justify-content:flex-start}
 }
 .historia p{color:#ecd9b8;max-width:760px;margin:10px auto;text-align:center}
+
+/* galeria-historia 2026-12-24 */
+.historia-galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px auto 6px;max-width:900px}
+.historia-galeria figure{margin:0}
+.historia-galeria img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border:1px solid rgba(201,163,92,.65);border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.4)}
+.historia-galeria .foto-casal{object-position:center 18%}
+.historia-galeria .foto-certificado{object-position:center 22%}
+.historia-galeria .foto-cachoeira{object-position:center 30%}
+.historia-galeria figcaption{color:#cdb28a;font-size:.88rem;text-align:center;margin-top:9px;line-height:1.45}
+@media(max-width:680px){.historia-galeria{grid-template-columns:1fr;max-width:420px}}
 </style>
 
 <style id="menu-fixo-2026-12-24">
@@ -165,6 +175,11 @@ if(emLive)b.style.display='flex';})();
  <h2>Nossa história</h2>
  <p>A espiritualidade, na nossa casa, vem de família: o bisavô da Sacerdotisa Daiane, <b>Senhor João Braz</b>, foi curandeiro, benzedeiro e rezador muito conhecido no interior de Minas; seu avô, <b>Senhor Geraldo de Menezes</b>, recebia revelações diretas da espiritualidade. Thiago é neto de mãe de santo de Umbanda.</p>
  <p>Trazemos aprendizados e ensinamentos da nossa ancestralidade sanguínea e também espiritual — fundamentos próprios, desenvolvidos e passados pela nossa ancestralidade e pela nossa espiritualidade. Em latim, <b>Ara</b> significa altar, local de oferendas sagradas. Desse nome criamos também a <b>Ara Associação Raiz Ancestral</b> e toda essa essência da raiz ancestral.</p>
+ <div class="historia-galeria">
+  <figure><img class="foto-casal" src="/assets/historia-casal.jpg" alt="Sacerdotisa Daiane e Thiago Bonatto em roupa de branco, com flores aos pés" loading="lazy"><figcaption>Sacerdotisa Daiane e Thiago Bonatto</figcaption></figure>
+  <figure><img class="foto-certificado" src="/assets/historia-certificado.jpg" alt="Sacerdotisa Daiane com certificado de sacerdócio de Umbanda diante do altar" loading="lazy"><figcaption>Sacerdócio de Umbanda da Sacerdotisa Daiane</figcaption></figure>
+  <figure><img class="foto-cachoeira" src="/assets/historia-cachoeira.jpg" alt="Sacerdotisa Daiane em ritual na cachoeira" loading="lazy"><figcaption>Em ritual na cachoeira</figcaption></figure>
+ </div>
  </section>
 </main>
 
