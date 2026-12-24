@@ -96,12 +96,12 @@ section[id]{scroll-margin-top:96px}
 
 </head><body>
 <header class="site-nav"><div class="site-nav-inner"><a class="marca" href="/">TEMPLO ARA</a><nav aria-label="Menu principal"><a href="/" aria-current="page">Início</a><a href="/#quem-somos">Quem somos</a><a href="/#nossa-historia">Nossa história</a><a href="/atendimentos/">Atendimentos</a><a href="/magias-coletivas/">Magias Coletivas</a><a href="/magias-individuais/">Magias Individuais</a><a href="/duvidas/">Dúvidas</a><a href="/#associacao-raiz-ancestral">Associação Raiz Ancestral</a><a href="/criacao/">Guia gratuito</a></nav></div></header>
-<div id="live-banner" style="display:none;position:fixed;left:50%;transform:translateX(-50%);top:12px;z-index:9999;width:max-content;max-width:calc(100vw - 24px);padding:12px 18px;border-radius:999px;background:linear-gradient(100deg,#2a0a12,#160a10);border:1px solid #c9a35c88;box-shadow:0 10px 34px #00000088,0 0 34px #c9a35c33;align-items:center;gap:12px;justify-content:center;text-align:center">
+<div id="live-banner" style="display:none;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:9999;width:max-content;max-width:calc(100vw - 24px);padding:12px 18px;border-radius:999px;background:linear-gradient(100deg,#2a0a12,#160a10);border:1px solid #c9a35c88;box-shadow:0 10px 34px #00000088,0 0 34px #c9a35c33;align-items:center;gap:12px;justify-content:center;text-align:center">
 <span style="width:11px;height:11px;border-radius:50%;background:#ff3b30;box-shadow:0 0 12px #ff3b30;animation:pulsa-live 1.4s ease-in-out infinite;flex:none"></span>
 <span id="live-texto" style="color:#f3e9d2;font-weight:700"></span>
 <a href="/whatsapp-thiago-live/?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20furar%20a%20fila%20da%20live%20do%20Thiago%20no%20TikTok." style="background:linear-gradient(135deg,#e8c87a,#c9a35c);color:#2a0a12;font-weight:800;padding:7px 16px;border-radius:999px;text-decoration:none;white-space:nowrap">FURA FILA</a>
 </div>
-<style>@keyframes pulsa-live{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.55}}</style>
+<style>@keyframes pulsa-live{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.55}}#live-banner{box-sizing:border-box}@media (max-width:640px){#live-banner{bottom:calc(84px + env(safe-area-inset-bottom,0px))!important;padding:8px 10px!important;gap:8px!important;max-width:calc(100vw - 20px)!important}#live-texto{font-size:14px;line-height:1.2}#live-banner a{padding:6px 12px!important;font-size:13px}}</style>
 <script>
 (function(){var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
 var h=agora.getHours()+agora.getMinutes()/60;
