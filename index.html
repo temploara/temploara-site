@@ -677,7 +677,7 @@
 <script>
 (function(){var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
 var h=agora.getHours()+agora.getMinutes()/60;
-var emLive=(h>=12&&h<14)||(h>=18&&h<20);
+var emLive=(h>=12&&h<13+20/60)||(h>=18&&h<19+20/60);
 var b=document.getElementById('live-banner'),t=document.getElementById('live-texto');
 if(emLive){t.textContent='Estamos em live agora no TikTok';b.style.display='flex';}})();
 </script>
