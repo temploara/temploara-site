@@ -75,6 +75,16 @@ footer{margin-top:50px;color:#cdb28a;font-size:.9rem;text-align:center}
  .card-img,.card-thumb{width:94px;flex-basis:94px}
  .btn{padding:10px 16px}
 }
+
+/* galeria-historia 2026-12-24 */
+.historia-galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px auto 6px;max-width:900px}
+.historia-galeria figure{margin:0}
+.historia-galeria img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border:1px solid rgba(201,163,92,.65);border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.4)}
+.historia-galeria .foto-casal{object-position:center 18%}
+.historia-galeria .foto-certificado{object-position:center 22%}
+.historia-galeria .foto-cachoeira{object-position:center 30%}
+.historia-galeria figcaption{color:#cdb28a;font-size:.88rem;text-align:center;margin-top:9px;line-height:1.45}
+@media(max-width:680px){.historia-galeria{grid-template-columns:1fr;max-width:420px}}
 </style>
 <style id="menu-fixo-2026-12-24">
 .site-nav{position:sticky;top:0;z-index:900;background:rgba(32,4,10,.96);backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,163,92,.45)}
@@ -179,6 +189,11 @@ footer{margin-top:50px;color:#cdb28a;font-size:.9rem;text-align:center}
 <p>Esse caminho atravessou as gerações. A mãe da Sacerdotisa, <b>Silvana Menezes</b>, parte da equipe do Templo Ara, segue cuidando de pessoas nas terapias integrativas. E <b>Thiago Bonatto</b>, seu esposo e companheiro de templo, também carrega essa herança: é neto de mãe de santo de Umbanda.</p>
 <p>Trazemos aprendizados e ensinamentos da nossa ancestralidade sanguínea e também espiritual — fundamentos próprios, desenvolvidos e passados pela nossa ancestralidade e pela nossa espiritualidade.</p>
 <p>Em latim, <b>Ara</b> significa altar, local de oferendas sagradas. Desse nome criamos também a <b>Ara Associação Raiz Ancestral</b> e toda essa essência da raiz ancestral: fundamento que não começou agora, vem de quem veio antes.</p>
+ <div class="historia-galeria">
+  <figure><img class="foto-casal" src="/assets/historia-casal.jpg" alt="Sacerdotisa Daiane e Thiago Bonatto em roupa de branco, com flores aos pés" loading="lazy"><figcaption>Sacerdotisa Daiane e Thiago Bonatto</figcaption></figure>
+  <figure><img class="foto-certificado" src="/assets/historia-certificado.jpg" alt="Sacerdotisa Daiane com certificado de sacerdócio de Umbanda diante do altar" loading="lazy"><figcaption>Sacerdócio de Umbanda da Sacerdotisa Daiane</figcaption></figure>
+  <figure><img class="foto-cachoeira" src="/assets/historia-cachoeira.jpg" alt="Sacerdotisa Daiane em ritual na cachoeira" loading="lazy"><figcaption>Em ritual na cachoeira</figcaption></figure>
+ </div>
 </section>
 
 <section class="box colabore" aria-labelledby="h-colabore">
