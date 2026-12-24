@@ -73,12 +73,12 @@ label{cursor:pointer}
 </style>
 </head><body>
 <header class="site-nav"><div class="site-nav-inner"><a class="marca" href="/">TEMPLO ARA</a><nav aria-label="Menu principal"><a href="/">Início</a><a href="/#quem-somos">Quem somos</a><a href="/#nossa-historia">Nossa história</a><a href="/atendimentos/">Atendimentos</a><a href="/magias-coletivas/" aria-current="page">Magias Coletivas</a><a href="/magias-individuais/">Magias Individuais</a><a href="/duvidas/">Dúvidas</a><a href="/#associacao-raiz-ancestral">Associação Raiz Ancestral</a><a href="/criacao/">Guia gratuito</a></nav></div></header>
-<div id="live-banner" style="display:none;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:9999;width:max-content;max-width:calc(100vw - 24px);padding:12px 18px;border-radius:999px;background:linear-gradient(100deg,#2a0a12,#160a10);border:1px solid #c9a35c88;box-shadow:0 10px 34px #00000088,0 0 34px #c9a35c33;align-items:center;gap:12px;justify-content:center;text-align:center">
+<div id="live-banner" style="display:none;position:fixed;left:50%;transform:translateX(-50%);top:var(--live-banner-top,66px);bottom:auto;z-index:899;width:max-content;max-width:calc(100vw - 24px);padding:8px 14px;border-radius:999px;background:linear-gradient(100deg,#2a0a12,#160a10);border:1px solid #c9a35c88;box-shadow:0 10px 34px #00000088,0 0 34px #c9a35c33;align-items:center;gap:12px;justify-content:center;text-align:center">
 <span style="width:11px;height:11px;border-radius:50%;background:#ff3b30;box-shadow:0 0 12px #ff3b30;animation:pulsa-live 1.4s ease-in-out infinite;flex:none"></span>
 <span id="live-texto" style="color:#f3e9d2;font-weight:700"></span>
 <a href="/whatsapp-thiago-live/?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20furar%20a%20fila%20da%20live%20do%20Thiago%20no%20TikTok." style="background:linear-gradient(135deg,#e8c87a,#c9a35c);color:#2a0a12;font-weight:800;padding:7px 16px;border-radius:999px;text-decoration:none;white-space:nowrap">FURA FILA</a>
 </div>
-<style>@keyframes pulsa-live{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.55}}#live-banner{box-sizing:border-box}@media (max-width:640px){#live-banner{bottom:calc(84px + env(safe-area-inset-bottom,0px))!important;padding:8px 10px!important;gap:8px!important;max-width:calc(100vw - 20px)!important}#live-texto{font-size:14px;line-height:1.2}#live-banner a{padding:6px 12px!important;font-size:13px}}</style>
+<style>@keyframes pulsa-live{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.55}}#live-banner{box-sizing:border-box}#live-texto{font-size:15px;line-height:1.2}@media (max-width:1100px){#live-banner{--live-banner-top:150px}}@media (max-width:640px){#live-banner{--live-banner-top:158px;padding:7px 9px!important;gap:8px!important;max-width:calc(100vw - 16px)!important}#live-texto{font-size:13.5px;line-height:1.15}#live-banner a{padding:6px 11px!important;font-size:12.5px}}</style>
 <script>
 (function(){var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
 var h=agora.getHours()+agora.getMinutes()/60;
@@ -87,7 +87,7 @@ var forcaManualLive=(agora.getFullYear()===2026&&agora.getMonth()===11&&agora.ge
 var emLive=forcaManualLive||(!feriadoNatal&&dia>=1&&dia<=5&&((h>=12&&h<13+20/60)||(h>=18&&h<19+20/60)))||location.search.indexOf('live=1')>=0;
 var b=document.getElementById('live-banner'),t=document.getElementById('live-texto');
 t.textContent='Thiago está em live agora no TikTok';
-if(emLive)b.style.display='flex';})();
+function posicionarLive(){var nav=document.querySelector('.site-nav');if(nav)b.style.setProperty('--live-banner-top',(nav.getBoundingClientRect().bottom+8)+'px');}posicionarLive();window.addEventListener('resize',posicionarLive);window.addEventListener('orientationchange',posicionarLive);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(posicionarLive);if(emLive)b.style.display='flex';})();
 </script>
 <div class="wrap">
 <h1>Magias Coletivas — Últimas do ano</h1>
@@ -171,7 +171,7 @@ checks.forEach(function(c){c.addEventListener('change',atualizar);});})();
 .quero-btn.marcada{background:#7a1220!important;color:#f9efdb!important}
 #barra-selecao{position:fixed;left:12px;right:12px;bottom:12px;z-index:999;background:#2a0a12;border:1px solid #c9a35c;border-radius:18px;padding:14px 16px;display:none;align-items:center;gap:12px;box-shadow:0 14px 34px rgba(0,0,0,.5);color:#f3e5c8}
 #barra-selecao b{color:#e8cf9a}
-#barra-selecao a{background:linear-gradient(160deg,#e8cf9a,#c9a35c);color:#5a0f1a;font-weight:700;padding:12px 18px;border-radius:999px;text-decoration:none;white-space:nowrap}
+#barra-selecao a{background:linear-gradient(160deg,#e8cf9a,#c9a35c);color:#5a0f1a;font-weight:700;padding:8px 14px;border-radius:999px;text-decoration:none;white-space:nowrap}
 </style>
 <div id="barra-selecao"><span id="barra-texto"></span><a id="barra-btn" href="/whatsapp/">Contratar no WhatsApp</a></div>
 <script>
