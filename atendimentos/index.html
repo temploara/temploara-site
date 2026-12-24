@@ -110,7 +110,7 @@ footer{margin-top:50px;color:#cdb28a;font-size:.9rem;text-align:center}
 <div id="live-banner" style="display:none;position:fixed;left:50%;transform:translateX(-50%);top:var(--live-banner-top,66px);bottom:auto;z-index:899;width:max-content;max-width:calc(100vw - 24px);padding:8px 14px;border-radius:999px;background:linear-gradient(100deg,#2a0a12,#160a10);border:1px solid #c9a35c88;box-shadow:0 10px 34px #00000088,0 0 34px #c9a35c33;align-items:center;gap:12px;justify-content:center;text-align:center">
 <span style="width:11px;height:11px;border-radius:50%;background:#ff3b30;box-shadow:0 0 12px #ff3b30;animation:pulsa-live 1.4s ease-in-out infinite;flex:none"></span>
 <span id="live-texto" style="color:#f3e9d2;font-weight:700"></span>
-<a href="/whatsapp-thiago-live/?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20furar%20a%20fila%20da%20live%20do%20Thiago%20no%20TikTok." style="background:linear-gradient(135deg,#e8c87a,#c9a35c);color:#2a0a12;font-weight:800;padding:7px 16px;border-radius:999px;text-decoration:none;white-space:nowrap">FURA FILA</a>
+<a id="fura-fila-btn" href="/whatsapp-thiago-live/?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20furar%20a%20fila%20da%20live%20do%20Thiago%20no%20TikTok." aria-haspopup="dialog" aria-controls="fura-fila-modal" style="background:linear-gradient(135deg,#e8c87a,#c9a35c);color:#2a0a12;font-weight:800;padding:7px 16px;border-radius:999px;text-decoration:none;white-space:nowrap">FURA FILA</a>
 </div>
 <style>@keyframes pulsa-live{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:.55}}@keyframes pulsa-botao-live{0%,100%{transform:translateX(-50%) scale(1);box-shadow:0 10px 34px #00000088,0 0 24px #c9a35c33}50%{transform:translateX(-50%) scale(1.03);box-shadow:0 14px 42px #00000099,0 0 46px #c9a35c77,0 0 24px #ff3b3044}}#live-banner{box-sizing:border-box;transform-origin:center;animation:pulsa-botao-live 1.6s ease-in-out infinite;will-change:transform,box-shadow}#live-texto{font-size:15px;line-height:1.2}@media (max-width:1100px){#live-banner{--live-banner-top:150px}}@media (max-width:640px){#live-banner{--live-banner-top:158px;padding:7px 9px!important;gap:8px!important;max-width:calc(100vw - 16px)!important}#live-texto{font-size:13.5px;line-height:1.15}#live-banner a{padding:6px 11px!important;font-size:12.5px}}</style>
 <script>
@@ -122,6 +122,115 @@ var emLive=forcaManualLive||(!feriadoNatal&&dia>=1&&dia<=5&&((h>=12&&h<13+20/60)
 var b=document.getElementById('live-banner'),t=document.getElementById('live-texto');
 t.textContent='Thiago está em live agora no TikTok';
 function posicionarLive(){var nav=document.querySelector('.site-nav');if(nav)b.style.setProperty('--live-banner-top',(nav.getBoundingClientRect().bottom+8)+'px');}posicionarLive();window.addEventListener('resize',posicionarLive);window.addEventListener('orientationchange',posicionarLive);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(posicionarLive);if(emLive)b.style.display='flex';})();
+</script>
+<!-- Prévia do Fura Fila da live -->
+<div id="fura-fila-modal" class="fura-modal" hidden>
+  <div class="fura-modal-fundo" data-fechar-fura></div>
+  <section class="fura-modal-caixa" role="dialog" aria-modal="true" aria-labelledby="fura-fila-titulo" aria-describedby="fura-fila-descricao">
+    <button type="button" class="fura-modal-fechar" data-fechar-fura aria-label="Fechar prévia do Fura Fila">&times;</button>
+    <p class="fura-modal-selo">Live do Thiago no TikTok</p>
+    <h2 id="fura-fila-titulo">Fura Fila — valores</h2>
+    <p id="fura-fila-descricao" class="fura-modal-intro">Confira os valores antes de chamar no WhatsApp. O atendimento é apenas online e, antes de pagar, confirme a disponibilidade na live.</p>
+    <ul class="fura-modal-valores">
+      <li><span>Carta do dia</span><strong>R$ 5</strong></li>
+      <li><span>Uma resposta simples</span><strong>R$ 15</strong></li>
+      <li><span>Uma resposta profunda</span><strong>R$ 25</strong></li>
+      <li><span>Uma resposta completa</span><strong>R$ 35</strong></li>
+      <li><span>Leitura Casal — pensamentos, sentimentos e intenções</span><strong>R$ 50</strong></li>
+      <li><span>Leitura Magia — pensamento, sentimento e conselho</span><strong>R$ 50</strong></li>
+      <li><span>Leitura por tema</span><strong>R$ 50</strong></li>
+    </ul>
+    <div class="fura-modal-pagamento">
+      <p><span>Pix</span><strong>11 97089-4128</strong><small>Favorecido: Templo Ara</small></p>
+      <button type="button" id="fura-fila-copiar-pix">Copiar chave Pix</button>
+      <p class="fura-modal-paypal">PayPal: <strong>Thiago.pvt@hotmail.com</strong>, com acréscimo de 10%.</p>
+    </div>
+    <a class="fura-modal-whatsapp" href="/whatsapp-thiago-live/?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20furar%20a%20fila%20da%20live%20do%20Thiago%20no%20TikTok.">Chamar no WhatsApp da live</a>
+    <button type="button" class="fura-modal-voltar" data-fechar-fura>Voltar</button>
+  </section>
+</div>
+<style>
+.fura-modal[hidden]{display:none!important}
+.fura-modal{position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;padding:18px;box-sizing:border-box;font-family:inherit}
+.fura-modal-fundo{position:absolute;inset:0;background:rgba(12,3,7,.78);backdrop-filter:blur(3px)}
+.fura-modal-caixa{position:relative;width:min(560px,100%);max-height:calc(100dvh - 36px);overflow-y:auto;box-sizing:border-box;padding:30px 30px 26px;border:1px solid rgba(232,200,122,.75);border-radius:24px;background:linear-gradient(160deg,#3d0a12 0%,#240711 58%,#17050c 100%);color:#f7ecd2;box-shadow:0 28px 80px rgba(0,0,0,.72),0 0 42px rgba(201,163,92,.22);animation:fura-modal-entra .22s ease-out}
+@keyframes fura-modal-entra{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:none}}
+.fura-modal-fechar{position:absolute;top:12px;right:12px;width:42px;height:42px;border:1px solid rgba(232,200,122,.55);border-radius:50%;background:rgba(255,248,231,.06);color:#f3dfae;font-size:28px;line-height:1;cursor:pointer}
+.fura-modal-fechar:hover,.fura-modal-fechar:focus-visible{background:rgba(232,200,122,.16);outline:2px solid #e8c87a;outline-offset:2px}
+.fura-modal-selo{margin:0 48px 6px 0;color:#e8c87a;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.fura-modal-caixa h2{margin:0 48px 10px 0;font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.65rem,5vw,2.15rem);font-weight:400;line-height:1.12;color:#fff3d6}
+.fura-modal-intro{margin:0 0 20px;color:#eadfc6;line-height:1.55}
+.fura-modal-valores{list-style:none;margin:0;padding:0;border-top:1px solid rgba(232,200,122,.28)}
+.fura-modal-valores li{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:11px 2px;border-bottom:1px solid rgba(232,200,122,.2);line-height:1.4}
+.fura-modal-valores strong{flex:none;color:#f3dfae;font-size:1.05rem;white-space:nowrap}
+.fura-modal-pagamento{margin:20px 0;padding:18px;border:1px solid rgba(232,200,122,.38);border-radius:18px;background:rgba(255,248,231,.055);text-align:center}
+.fura-modal-pagamento p{margin:0}
+.fura-modal-pagamento p span,.fura-modal-pagamento p small{display:block;color:#d8c49b}
+.fura-modal-pagamento p span{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.fura-modal-pagamento p strong{display:block;margin:4px 0 2px;color:#fff3d6;font-size:1.45rem;letter-spacing:.02em}
+.fura-modal-pagamento button{margin-top:14px;padding:11px 22px;border:1px solid #e8c87a;border-radius:999px;background:transparent;color:#f3dfae;font:inherit;font-weight:800;cursor:pointer}
+.fura-modal-pagamento button:hover,.fura-modal-pagamento button:focus-visible{background:rgba(232,200,122,.15);outline:2px solid #e8c87a;outline-offset:2px}
+.fura-modal-paypal{margin-top:16px!important;color:#eadfc6;line-height:1.45;overflow-wrap:anywhere}
+.fura-modal-whatsapp{display:block;padding:15px 22px;border-radius:999px;background:linear-gradient(135deg,#e8c87a,#c9a35c);color:#2a0a12;text-align:center;text-decoration:none;font-weight:900;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.fura-modal-whatsapp:hover,.fura-modal-whatsapp:focus-visible{filter:brightness(1.06);outline:2px solid #fff3d6;outline-offset:3px}
+.fura-modal-voltar{display:block;margin:12px auto 0;padding:8px 18px;border:0;background:transparent;color:#d8c49b;font:inherit;font-weight:700;cursor:pointer}
+.fura-modal-voltar:hover,.fura-modal-voltar:focus-visible{color:#fff3d6;text-decoration:underline;outline:none}
+@media (max-width:640px){.fura-modal{align-items:flex-end;padding:10px}.fura-modal-caixa{max-height:calc(100dvh - 20px);padding:26px 20px 20px;border-radius:22px}.fura-modal-valores li{gap:14px;padding:10px 0}.fura-modal-pagamento{padding:16px 12px}}
+@media (prefers-reduced-motion:reduce){.fura-modal-caixa{animation:none}}
+</style>
+<script>
+(function(){
+  var abrir=document.getElementById('fura-fila-btn');
+  var modal=document.getElementById('fura-fila-modal');
+  if(!abrir||!modal)return;
+  var fecharBtn=modal.querySelector('.fura-modal-fechar');
+  var copiarBtn=document.getElementById('fura-fila-copiar-pix');
+  var ultimoFoco=null;
+  function abrirModal(evento){
+    evento.preventDefault();
+    ultimoFoco=document.activeElement;
+    modal.hidden=false;
+    document.body.style.overflow='hidden';
+    if(fecharBtn)fecharBtn.focus();
+  }
+  function fecharModal(){
+    if(modal.hidden)return;
+    modal.hidden=true;
+    document.body.style.overflow='';
+    if(ultimoFoco&&ultimoFoco.focus)ultimoFoco.focus();
+  }
+  abrir.addEventListener('click',abrirModal);
+  modal.querySelectorAll('[data-fechar-fura]').forEach(function(el){el.addEventListener('click',fecharModal);});
+  document.addEventListener('keydown',function(evento){
+    if(evento.key==='Escape')fecharModal();
+  });
+  if(copiarBtn){
+    copiarBtn.addEventListener('click',function(){
+      var chave='11970894128';
+      function sucesso(){
+        copiarBtn.textContent='Chave Pix copiada';
+        window.setTimeout(function(){copiarBtn.textContent='Copiar chave Pix';},2400);
+      }
+      function alternativa(){
+        var campo=document.createElement('textarea');
+        campo.value=chave;
+        campo.setAttribute('readonly','');
+        campo.style.position='fixed';
+        campo.style.opacity='0';
+        document.body.appendChild(campo);
+        campo.select();
+        try{document.execCommand('copy');sucesso();}
+        catch(e){copiarBtn.textContent='Copie: 11 97089-4128';}
+        document.body.removeChild(campo);
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(chave).then(sucesso).catch(alternativa);
+      }else{
+        alternativa();
+      }
+    });
+  }
+})();
 </script>
 <div class="wrap">
 <h1>Atendimentos — Templo Ara</h1>
