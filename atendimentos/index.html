@@ -184,47 +184,47 @@ footer{margin-top:50px;color:#cdb28a;font-size:.9rem;text-align:center}
 <p class="pix-chave">64.850.277/0001-96</p>
 <p class="banco">Ara Associação Raiz Ancestral · Banco Cora</p>
 <button type="button" class="copiar" data-pix="64.850.277/0001-96" onclick="copiarChavePix(this)">Copiar chave Pix</button>
-<p class="aviso">A doação é <b>voluntária</b> e separada de consultas e magias: doar não compra atendimento, e contratar consulta ou magia não exige doação. É só uma forma de fortalecer a casa. Muito axé! 🙏</p>
+<p class="aviso">A doação é <b>voluntária</b> e separada de consultas e magias: doar não compra atendimento, e contratar consulta ou magia não exige doação. É só uma forma de fortalecer a casa. Muito axé! </p>
 </section>
 <script>
 function copiarChavePix(botao){
-  var chave=botao.getAttribute('data-pix');
-  function ok(){var t=botao.textContent;botao.textContent='Chave copiada ✓';setTimeout(function(){botao.textContent=t;},2500);}
-  function fallback(){
-    var ta=document.createElement('textarea');ta.value=chave;ta.setAttribute('readonly','');
-    ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);
-    ta.select();ta.setSelectionRange(0,ta.value.length);
-    try{if(document.execCommand('copy')){ok();}else{botao.textContent='Copie a chave acima';}}
-    catch(e){botao.textContent='Copie a chave acima';}
-    document.body.removeChild(ta);
-  }
-  if(navigator.clipboard&&navigator.clipboard.writeText){
-    navigator.clipboard.writeText(chave).then(ok).catch(fallback);
-  }else{fallback();}
+ var chave=botao.getAttribute('data-pix');
+ function ok(){var t=botao.textContent;botao.textContent='Chave copiada ';setTimeout(function(){botao.textContent=t;},2500);}
+ function fallback(){
+ var ta=document.createElement('textarea');ta.value=chave;ta.setAttribute('readonly','');
+ ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);
+ ta.select();ta.setSelectionRange(0,ta.value.length);
+ try{if(document.execCommand('copy')){ok();}else{botao.textContent='Copie a chave acima';}}
+ catch(e){botao.textContent='Copie a chave acima';}
+ document.body.removeChild(ta);
+ }
+ if(navigator.clipboard&&navigator.clipboard.writeText){
+ navigator.clipboard.writeText(chave).then(ok).catch(fallback);
+ }else{fallback();}
 }
 </script>
 
 
 </div>
 <footer class="site-footer">
-  <div class="f-marca">TEMPLO ARA — Raiz Ancestral</div>
-  <div>Sacerdotisa Daiane Menezes &amp; Thiago Bonatto · temploara.com.br</div>
-  <div class="f-links">
-    <a href="/whatsapp/">WhatsApp Sacerdotisa Daiane (11) 93455-2885</a>
-    <a href="/whatsapp-thiago-live/">Thiago — live (11) 97089-4128</a>
-    <a href="/whatsapp-thiago-consulta/">Thiago — consulta (11) 98147-0708</a>
-  </div>
-  <div class="f-links">
-    <a href="https://instagram.com/sacerdotisa.daiane" target="_blank" rel="noopener">Instagram @sacerdotisa.daiane</a>
-    <a href="https://instagram.com/sacerdotisa.daiane.reserva" target="_blank" rel="noopener">Instagram reserva</a>
-    <a href="https://instagram.com/thiagobonatto_oraculista" target="_blank" rel="noopener">Instagram @thiagobonatto_oraculista</a>
-    <a href="https://www.tiktok.com/@sacerdotisa.daiane" target="_blank" rel="noopener">TikTok @sacerdotisa.daiane</a>
-    <a href="https://www.tiktok.com/@thiagobonatto_oficial" target="_blank" rel="noopener">TikTok @thiagobonatto_oficial</a>
-    <a href="https://www.youtube.com/@sacerdotisa.daiane" target="_blank" rel="noopener">YouTube @sacerdotisa.daiane</a>
-    <a href="https://youtube.com/@oraculo_divino" target="_blank" rel="noopener">YouTube @oraculo_divino</a>
-  </div>
-  <div class="f-cnpj">TEMPLO ARA LTDA · CNPJ 60.232.082/0001-21<br>Ara Associação Raiz Ancestral · CNPJ 64.850.277/0001-96</div>
-  <div class="f-cnpj">© Templo Ara — Raiz Ancestral · Gratidão pela visita. Muito axé!</div>
+ <div class="f-marca">TEMPLO ARA — Raiz Ancestral</div>
+ <div>Sacerdotisa Daiane Menezes &amp; Thiago Bonatto · temploara.com.br</div>
+ <div class="f-links">
+ <a href="/whatsapp/">WhatsApp Sacerdotisa Daiane (11) 93455-2885</a>
+ <a href="/whatsapp-thiago-live/">Thiago — live (11) 97089-4128</a>
+ <a href="/whatsapp-thiago-consulta/">Thiago — consulta (11) 98147-0708</a>
+ </div>
+ <div class="f-links">
+ <a href="https://instagram.com/sacerdotisa.daiane" target="_blank" rel="noopener">Instagram @sacerdotisa.daiane</a>
+ <a href="https://instagram.com/sacerdotisa.daiane.reserva" target="_blank" rel="noopener">Instagram reserva</a>
+ <a href="https://instagram.com/thiagobonatto_oraculista" target="_blank" rel="noopener">Instagram @thiagobonatto_oraculista</a>
+ <a href="https://www.tiktok.com/@sacerdotisa.daiane" target="_blank" rel="noopener">TikTok @sacerdotisa.daiane</a>
+ <a href="https://www.tiktok.com/@thiagobonatto_oficial" target="_blank" rel="noopener">TikTok @thiagobonatto_oficial</a>
+ <a href="https://www.youtube.com/@sacerdotisa.daiane" target="_blank" rel="noopener">YouTube @sacerdotisa.daiane</a>
+ <a href="https://youtube.com/@oraculo_divino" target="_blank" rel="noopener">YouTube @oraculo_divino</a>
+ </div>
+ <div class="f-cnpj">TEMPLO ARA LTDA · CNPJ 60.232.082/0001-21<br>Ara Associação Raiz Ancestral · CNPJ 64.850.277/0001-96</div>
+ <div class="f-cnpj">© Templo Ara — Raiz Ancestral · Gratidão pela visita. Muito axé!</div>
 </footer>
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fb13df81b6af47b59aa5467e2688ad1c"}'></script><!-- End Cloudflare Web Analytics -->
