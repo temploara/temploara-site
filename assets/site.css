@@ -1,0 +1,39 @@
+/* Templo Ara — rodapé e menu mobile (compartilhado) */
+.site-footer.rodape{margin-top:72px;padding:64px 24px 38px;text-align:center;color:#f7ecd4;background:linear-gradient(180deg,rgba(58,10,22,.55),rgba(20,2,7,.92));border-top:1px solid rgba(201,163,92,.45)}
+.rodape-inner{max-width:1040px;margin:0 auto}
+.rodape-marca{font-family:Georgia,'Times New Roman',serif;font-size:1.35rem;letter-spacing:.38em;text-indent:.38em;color:#e8c87a;margin:0}
+.rodape-sub{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:1.05rem;color:#f3dfae;margin:10px 0 0}
+.rodape-tag{font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;color:#cdb28a;margin:14px 0 0}
+.rodape-linha{width:72px;height:1px;margin:36px auto;background:linear-gradient(90deg,transparent,rgba(201,163,92,.8),transparent);border:0}
+.rodape-colunas{display:grid;grid-template-columns:1fr 1fr;gap:28px 64px;max-width:820px;margin:0 auto}
+.rodape-coluna h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:1.18rem;color:#f7ecd4;margin:0}
+.rodape-canal{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:#cdb28a;margin:12px 0 18px}
+.rodape-botoes{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.site-footer.rodape a.rodape-btn{display:inline-block;padding:11px 24px;border:1px solid rgba(201,163,92,.65);border-radius:999px;color:#f3dfae;text-decoration:none;font-size:.95rem;transition:background .2s,color .2s}
+.site-footer.rodape a.rodape-btn:hover{background:rgba(201,163,92,.18);color:#fff6e0;text-decoration:none}
+.rodape-icones{display:flex;justify-content:center;gap:12px;margin-top:22px}
+.site-footer.rodape a.rodape-icone{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid rgba(201,163,92,.4);border-radius:50%;color:#e8c87a;text-decoration:none;transition:background .2s,color .2s}
+.site-footer.rodape a.rodape-icone:hover{background:rgba(201,163,92,.16);color:#fff6e0;text-decoration:none}
+.rodape-icone svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.rodape-reserva{margin:18px 0 0;font-size:.9rem;color:#cdb28a}
+.site-footer.rodape .rodape-reserva a{color:#f3dfae;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(201,163,92,.55)}
+.rodape-institucional{margin:0;font-size:.95rem;color:#cdb28a}
+.site-footer.rodape .rodape-institucional a{color:#f3dfae;text-decoration:none}
+.site-footer.rodape .rodape-institucional a:hover{text-decoration:underline;text-underline-offset:4px}
+.rodape-legal{margin-top:30px;font-size:.82rem;line-height:1.9;color:#b79d72}
+.rodape-legal p{margin:0}
+.rodape-axe{margin-top:16px!important;font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:.98rem;color:#e8c87a}
+.menu-toggle{display:none;background:none;border:1px solid rgba(201,163,92,.55);border-radius:10px;width:44px;height:40px;padding:10px;cursor:pointer;flex:none}
+.menu-toggle span{display:block;height:2px;background:#e8c87a;border-radius:2px;margin:5px 0;transition:transform .25s,opacity .25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:900px){
+  .rodape-colunas{grid-template-columns:1fr;gap:44px}
+  .site-footer.rodape{padding:52px 20px 34px}
+  html.tem-menu .site-nav-inner{flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 16px}
+  html.tem-menu .menu-toggle{display:block}
+  html.tem-menu .site-nav nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:10px 0 6px}
+  html.tem-menu .site-nav nav.aberto{display:flex}
+  html.tem-menu .site-nav nav a{padding:13px 8px;border-top:1px solid rgba(201,163,92,.16);border-radius:0;font-size:1rem}
+}
