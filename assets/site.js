@@ -50,3 +50,19 @@ var LIVE_DAIANE_MAGIAS_COLETIVAS_ATIVA = false;
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mostrarBotaoLiveDaiane);
   else mostrarBotaoLiveDaiane();
 })();
+
+// Posiciona o botão da Daiane logo abaixo do menu (e abaixo do botão do Thiago, se ele estiver visível).
+(function () {
+  function posicionarLiveDaiane() {
+    var botao = document.querySelector('.live-daiane-banner');
+    var nav = document.querySelector('.site-nav');
+    if (!botao || !nav) return;
+    var topo = nav.getBoundingClientRect().bottom + 8;
+    var thiago = document.getElementById('live-banner');
+    if (thiago && !thiago.hidden && getComputedStyle(thiago).display !== 'none') topo = Math.max(topo, thiago.getBoundingClientRect().bottom + 8);
+    document.documentElement.style.setProperty('--live-daiane-magias-top', topo + 'px');
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', posicionarLiveDaiane);
+  else posicionarLiveDaiane();
+  window.addEventListener('resize', posicionarLiveDaiane);
+})();
