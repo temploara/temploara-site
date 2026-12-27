@@ -34,7 +34,7 @@
 
 // Live da Sacerdotisa Daiane — Magias Coletivas (hoje, 27/12/2026)
 // PREPARADO E OCULTO: troque false por true quando ela avisar que abriu a live.
-var LIVE_DAIANE_MAGIAS_COLETIVAS_ATIVA = false;
+var LIVE_DAIANE_MAGIAS_COLETIVAS_ATIVA = true;
 (function () {
   if (!LIVE_DAIANE_MAGIAS_COLETIVAS_ATIVA) return;
   function mostrarBotaoLiveDaiane() {
