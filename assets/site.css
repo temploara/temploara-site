@@ -37,3 +37,7 @@
   html.tem-menu .site-nav nav.aberto{display:flex}
   html.tem-menu .site-nav nav a{padding:13px 8px;border-top:1px solid rgba(201,163,92,.16);border-radius:0;font-size:1rem}
 }
+
+/* Live da Sacerdotisa Daiane — Magias Coletivas: pílula abaixo do menu, botão inteiro pulsando (como o do Thiago) */
+.live-daiane-banner{position:fixed;left:50%;top:var(--live-daiane-magias-top,76px);z-index:899;display:flex;align-items:center;justify-content:center;width:max-content;max-width:calc(100vw - 24px);box-sizing:border-box;padding:12px 22px;border:1px solid rgba(232,200,122,.65);border-radius:999px;background:linear-gradient(135deg,#8f1224,#4a0d18);color:#f7ecd4;text-decoration:none;text-align:center;font-weight:800;font-size:clamp(.95rem,3.8vw,1.05rem);line-height:1.35;box-shadow:0 10px 34px rgba(0,0,0,.45);transform-origin:center;animation:pulsa-botao-live-daiane 1.4s ease-in-out infinite}
+@keyframes pulsa-botao-live-daiane{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.045)}}
