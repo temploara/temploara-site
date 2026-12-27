@@ -44,7 +44,7 @@ var LIVE_DAIANE_MAGIAS_COLETIVAS_ATIVA = false;
     var botao = document.createElement('a');
     botao.className = 'live-daiane-banner';
     botao.href = '/magias-coletivas/';
-    botao.textContent = '🔴 AO VIVO AGORA — Sacerdotisa Daiane · Live de Magias Coletivas — Toque para contratar →';
+    botao.textContent = '🔴 AO VIVO AGORA · Live de Magias Coletivas — Toque para contratar →';
     nav.after(botao);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mostrarBotaoLiveDaiane);
