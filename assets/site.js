@@ -31,3 +31,22 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar);
   else iniciar();
 })();
+
+// Live da Sacerdotisa Daiane — Magias Coletivas (hoje, 27/12/2026)
+// PREPARADO E OCULTO: troque false por true quando ela avisar que abriu a live.
+var LIVE_DAIANE_MAGIAS_COLETIVAS_ATIVA = false;
+(function () {
+  if (!LIVE_DAIANE_MAGIAS_COLETIVAS_ATIVA) return;
+  function mostrarBotaoLiveDaiane() {
+    if (document.querySelector('.live-daiane-banner')) return;
+    var nav = document.querySelector('.site-nav');
+    if (!nav) return;
+    var botao = document.createElement('a');
+    botao.className = 'live-daiane-banner';
+    botao.href = '/magias-coletivas/';
+    botao.textContent = '🔴 AO VIVO AGORA — Sacerdotisa Daiane · Live de Magias Coletivas — Toque para contratar →';
+    nav.after(botao);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mostrarBotaoLiveDaiane);
+  else mostrarBotaoLiveDaiane();
+})();
