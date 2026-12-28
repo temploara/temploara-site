@@ -119,7 +119,7 @@ section[id]{scroll-margin-top:96px}
 var h=agora.getHours()+agora.getMinutes()/60;
 var dia=agora.getDay();var feriadoNatal=(agora.getFullYear()===2026&&agora.getMonth()===11&&(agora.getDate()===24||agora.getDate()===25));
 var forcaManualLive=(agora.getFullYear()===2026&&agora.getMonth()===11&&agora.getDate()===24&&h<15);
-var emLive=forcaManualLive||(!feriadoNatal&&dia>=1&&dia<=5&&((h>=12&&h<13+20/60)||(h>=18&&h<19+20/60)))||location.search.indexOf('live=1')>=0;
+var emLive=forcaManualLive||(!feriadoNatal&&dia>=1&&dia<=5&&((h>=12&&h<13+20/60)||(h>=18&&h<19+20/60&&!(agora.getFullYear()===2026&&agora.getMonth()===11&&agora.getDate()===31))))||location.search.indexOf('live=1')>=0;
 var b=document.getElementById('live-banner'),t=document.getElementById('live-texto');
 t.textContent='Thiago está em live agora no TikTok';
 function posicionarLive(){var nav=document.querySelector('.site-nav');if(nav)b.style.setProperty('--live-banner-top',(nav.getBoundingClientRect().bottom+8)+'px');}posicionarLive();window.addEventListener('resize',posicionarLive);window.addEventListener('orientationchange',posicionarLive);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(posicionarLive);if(emLive)b.style.display='flex';})();
